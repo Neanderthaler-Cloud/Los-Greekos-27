@@ -98,7 +98,11 @@ button:disabled{opacity:0.4;box-shadow:none;transform:none;}
 .pdf-bar h2{margin:0;font-size:1rem;}
 .pdf-bar .navbtn{width:40px;height:40px;}
 .pdf-bar .navbtn svg{width:18px;height:18px;}
-.pdf-frame{flex:1;width:100%;border:0;background:#fff;}
+.pdf-scroll{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;background:#525659;overscroll-behavior:contain;}
+.pdf-pages{display:flex;flex-direction:column;align-items:center;gap:6px;padding:6px 0;}
+.pdf-page-wrap{position:relative;width:100%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,0.4);}
+.pdf-page-wrap canvas{display:block;width:100%;height:auto;}
+.pdf-placeholder{position:absolute;inset:0;background:#e8e8e8;}
 .pdf-fallback{flex:none;margin:0;padding:8px 14px calc(10px + env(safe-area-inset-bottom,0px));text-align:center;}
 .holegrid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:6px;}
 .holegrid button{margin:0;padding:10px 0;border-radius:var(--r-sm);font-size:0.95rem;font-weight:700;}
