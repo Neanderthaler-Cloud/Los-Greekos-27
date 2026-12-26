@@ -69,7 +69,7 @@ const HOLE_TACTICS_SHORT = {
   "Der 260 m lange Drive nach rechts, der 200 m mit See vorm Grün übrig lässt, ist für 175 m Carry kein Thema – auf die linke, tiefere Fairwayseite zielen und den Lay-up bei 120 m oder näher ansetzen; rechts vom Grün ist Wasser.",
   "Die Fairwaykuppe bei rund 190 m ist für 175 m Carry gerade noch bis knapp davor erreichbar – lieber etwas kürzer anspielen, als zu riskieren, blind über die Kuppe zu spielen. Das erhöhte kleine Grün hat steilen Rough davor.",
   "Unverändert: Mit dem besten Schläger direkt auf die Fahne zielen; Bunker liegen 30 m kurz-links und 10 m kurz-rechts. Das Fairway ist nahe am Grün am breitesten; ein kürzerer Schlag landet dort ohnehin günstig.",
-  "Unverändert, nur der Schlägerwahl wegen Gegenwind etwas mehr Aufmerksamkeit schenken: Der große Bunker in der Böschung verlangt, den Ball aufs Grün zu tragen.",
+  "Unverändert: Durch die Lage des Lochs steht meist Gegenwind, die 160 m spielen also länger als gemessen – einen Schläger mehr einplanen. Der große Bunker in der Böschung verlangt, den Ball aufs Grün zu tragen.",
   "Technisch anspruchsvoll bleibt es auch mit 175 m Carry: Der Abschlag muss den Anspielschlag zum kleinen, erhöhten Grün vorbereiten; tiefer roter Rough liegt links vom Cartweg. Rechts bailen ist die sicherere Wahl.",
   "Unverändert: Zwei Bunker liegen rechts vom Grün, flauschiger Rough drumherum erschwert Chip und Putt – ein Par gilt als gutes Ergebnis.",
   "Die Fairwaykuppe bei rund 250 m liegt für 175 m Carry außer Reichweite – der Drive bleibt davor liegen, was den zweiten Schlag blind macht. Die Platzmarkierung gibt die Linie vor; rechts bailen bedeutet einen gefährlichen Schlag übers Wasser.",
