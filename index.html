@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Los Greekos 27</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Los Greekos 27">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="claude:search" content="Schlaegerfolgen-Rechner fuer neun Golfplaetze an der Costa del Sol mit Taktikhinweisen je Loch in zwei Varianten (Normal und Kurzer Schlaeger 175m).">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=IBM+Plex+Sans+Condensed:wght@400;500;600;700&family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+  <div class="screen" id="screenOnboarding">
+    <div class="titleblock">
+      <div>
+        <div class="teamrow">
+          <img src="/crest.png" alt="Malaga Malakas Wappen" class="crest">
+          <div>
+            <div class="teamname display">Málaga Malakas</div>
+            <div class="brand">3rd Los Greekos Andalucia Masters Championship</div>
+          </div>
+        </div>
+        <div class="sub">Kurz vorstellen, bevor es auf die erste Bahn geht.</div>
+      </div>
+    </div>
+    <div class="greek-rule" style="margin:-10px 0 16px;"></div>
+    <div class="card">
+      <h2>Willkommen</h2>
+      <label for="obName">Spielername</label>
+      <input type="text" id="obName" placeholder="Name">
+      <label for="obHcp">Handicap-Index</label>
+      <input type="number" id="obHcp" step="0.1" placeholder="z. B. 18.4">
+      <div class="note">Der Handicap-Index wird für Stableford-/Nettoscore-Anzeigen in der Übersicht verwendet, sobald für einen Platz Course Rating, Slope und Vorgabe-Rang hinterlegt sind. Beides lässt sich später jederzeit in den Einstellungen ändern.</div>
+    </div>
+    <button type="button" id="obSave">Los geht's</button>
+  </div>
+
+  <div class="screen active" id="screenHome">
+    <div class="titleblock">
+      <div>
+        <div class="teamrow">
+          <img src="/crest.png" alt="Malaga Malakas Wappen" class="crest">
+          <div>
+            <div class="teamname display">Málaga Malakas</div>
+            <div class="brand">3rd Los Greekos Andalucia Masters Championship</div>
+          </div>
+        </div>
+        <div class="sub">Platz wählen, Abschlag festlegen, Scorekarte Loch für Loch durchgehen.</div>
+      </div>
+      <button type="button" class="navbtn" id="gearHome" aria-label="Einstellungen">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 15a3 3 0 100-6 3 3 0 000 6z" stroke="currentColor" stroke-width="2"/>
+          <path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z" stroke="currentColor" stroke-width="2"/>
+        </svg>
+      </button>
+    </div>
+    <div class="greek-rule" style="margin:-10px 0 16px;"></div>
+    <div class="card">
+      <h2>Spieler</h2>
+      <label for="playerNameHome">Spielername</label>
+      <input type="text" id="playerNameHome" placeholder="Name">
+      <label for="playerHcpHome">Handicap-Index</label>
+      <input type="number" id="playerHcpHome" step="0.1" placeholder="z. B. 18.4">
+    </div>
+    <div class="card">
+      <h2>Platz</h2>
+      <select id="course"></select>
+      <label for="teeHome">Abschlag</label>
+      <select id="teeHome"></select>
+      <div class="note" id="teeNoteHome"></div>
+    </div>
+    <div class="card" id="scoreCard" style="display:none;">
+      <div class="card-head">
+        <h2>Platzscore</h2>
+        <span class="meta mono" id="scoreMeta">–</span>
+      </div>
+      <div class="scoreline">
+        <div><div class="n mono" id="scorePar">–</div><div class="l">Par gesamt</div></div>
+        <div><div class="n mono" id="scoreLen">–</div><div class="l">Länge</div></div>
+        <div><div class="n mono" id="scoreHoles">–</div><div class="l">Löcher</div></div>
+      </div>
+    </div>
+    <button type="button" id="toHole" disabled>Weiter zur Scorekarte →</button>
+    <div class="greek-rule" style="margin-top:20px;"></div>
+  </div>
+
+  <div class="screen" id="screenSettings">
+    <div class="topbar">
+      <button type="button" class="navbtn" id="settingsBack" aria-label="Zurück"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <h1>Einstellungen</h1>
+    </div>
+    <div class="segtabs">
+      <button type="button" class="active" id="tabEntfernungenBtn">Entfernungen</button>
+      <button type="button" id="tabBagBtn">Bag</button>
+      <button type="button" id="tabSpielerBtn">Spieler</button>
+    </div>
+    <div class="subpanel" id="panelSpieler">
+      <div class="card">
+        <h2>Spielerprofil</h2>
+        <label for="playerName">Spielername</label>
+        <input type="text" id="playerName" placeholder="Name">
+        <label for="playerHcp">Handicap-Index</label>
+        <input type="number" id="playerHcp" step="0.1" placeholder="z. B. 18.4">
+        <div class="note">Wird für die Stableford-/Nettoscore-Berechnung in der Übersicht genutzt, sofern für den gewählten Platz und Abschlag Course Rating, Slope und Vorgabe-Rang hinterlegt sind.</div>
+      </div>
+    </div>
+    <div class="subpanel active" id="panelEntfernungen">
+      <div class="card">
+        <h2>Einheit</h2>
+        <div class="chiprow" id="unitRow">
+          <button type="button" class="chip" data-unit="m">Meter</button>
+          <button type="button" class="chip" data-unit="yd">Yards</button>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Schlägerweiten (volle Gesamtdistanz, <span class="unitlbl">m</span>)</h2>
+        <div id="clubInputs"></div>
+      </div>
+      <div class="card">
+        <h2>Wedge-Flugweite (<span class="unitlbl">m</span>)</h2>
+        <div id="wedgeInputs"></div>
+        <label for="rollout">Angenommener Auslauf beim Wedge (<span class="unitlbl">m</span>)</label>
+        <input type="number" id="rollout">
+      </div>
+      <div class="card">
+        <h2>Layup – Ziel-Restdistanz vor dem Grün (<span class="unitlbl">m</span>)</h2>
+        <div class="row">
+          <div><label for="tmin">Minimum</label><input type="number" id="tmin"></div>
+          <div><label for="tmax">Maximum</label><input type="number" id="tmax"></div>
+        </div>
+      </div>
+      <button type="button" class="secondary" id="defaults">Beispielwerte laden</button>
+      <div class="note">Die Liste richtet sich nach den im Reiter „Bag" ausgewählten Schlägern – dort zuerst festlegen, was im Bag steckt.</div>
+    </div>
+    <div class="subpanel" id="panelBag">
+      <div class="card">
+        <h2>Hölzer</h2>
+        <div class="chiprow" data-group="woods"></div>
+      </div>
+      <div class="card">
+        <h2>Hybriden</h2>
+        <div class="chiprow" data-group="hybrids"></div>
+      </div>
+      <div class="card">
+        <h2>Eisen</h2>
+        <div class="chiprow" data-group="irons"></div>
+      </div>
+      <div class="card">
+        <h2>Wedges</h2>
+        <div class="chiprow" data-group="wedges"></div>
+      </div>
+      <div class="note">Tippen zum An- und Abwählen. Zeigt, was tatsächlich im Bag steckt – unabhängig von den Entfernungen oben.</div>
+    </div>
+    <div class="hint">Dieses Profil gilt für dieses Gerät und bleibt gespeichert. Jeder Mitspieler trägt seine eigenen Werte auf seinem eigenen Handy ein. Die Entfernungen werden nur für Schläger abgefragt, die im Bag aktiv sind.</div>
+  </div>
+
+  <div class="screen" id="screenCard">
+    <div class="topbar">
+      <button type="button" class="navbtn" id="cardBack" aria-label="Zurück"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <h1 id="cardCourseName">Platz</h1>
+      <button type="button" class="navbtn" id="gearCard" aria-label="Einstellungen">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 15a3 3 0 100-6 3 3 0 000 6z" stroke="currentColor" stroke-width="2"/>
+          <path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z" stroke="currentColor" stroke-width="2"/>
+        </svg>
+      </button>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <h2>Bahn</h2>
+        <span class="badge mono" id="holeBadge">01</span>
+      </div>
+      <span class="meta mono" id="metaLine">–</span>
+      <label for="holeJump">Loch direkt wählen</label>
+      <select id="holeJump"></select>
+      <div class="row">
+        <div>
+          <label for="length">Bahnlänge (<span class="unitlbl">m</span>)</label>
+          <input type="number" id="length">
+        </div>
+      </div>
+      <label>Fahnenposition (heutiges Pin-Sheet)</label>
+      <div class="chiprow pinrow" id="pinRow">
+        <button type="button" class="chip" data-pin="F">Vorne</button>
+        <button type="button" class="chip" data-pin="M">Mitte</button>
+        <button type="button" class="chip" data-pin="B">Hinten</button>
+      </div>
+      <div class="navrow">
+        <button type="button" class="secondary" id="holePrev">‹ Loch</button>
+        <button type="button" class="secondary" id="holeNext">Loch ›</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <h2>Lochskizze</h2>
+      </div>
+      <div class="holesketch" id="holeSketch"></div>
+      <div class="note">Schematische Orientierungsskizze (Par, Länge, grobe Form) – keine vermessene Darstellung des realen Lochverlaufs.</div>
+      <button type="button" class="secondary" id="toggleMap">Satellitenansicht (Google Maps)</button>
+      <div class="mapembed" id="mapEmbed" style="display:none;margin-top:10px;"></div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <h2>Grünlesehilfe</h2>
+      </div>
+      <div id="greenInfoBox" class="result"></div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <h2>Taktik</h2>
+      </div>
+      <div class="chiprow" id="tacticsModeRow" style="margin-bottom:10px;">
+        <button type="button" class="chip" data-mode="normal">Normal</button>
+        <button type="button" class="chip" data-mode="short">Kurzer Schläger (175 m)</button>
+      </div>
+      <div id="tacticsBox" class="result"></div>
+      <div class="note">Eigene Platznotizen (Stand Februar), bezogen auf Mitte/Weiß-Tee – ergänzt die automatische Schlägerfolge unten, ersetzt aber nicht den Blick aufs Pin-Sheet vor Ort. Die Variante „Kurzer Schläger" passt die Hinweise auf einen Driver mit rund 175 m Carry an.</div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <h2>Ergebnis</h2>
+      </div>
+      <span class="meta mono" id="roundMeta">Noch keine Eingabe</span>
+      <div class="row">
+        <div><label for="holeScore">Schläge</label><input type="number" id="holeScore" min="1"></div>
+        <div><label for="holePutts">Putts</label><input type="number" id="holePutts" min="0"></div>
+      </div>
+      <div class="navrow">
+        <button type="button" class="secondary" id="resetRound">Runde zurücksetzen</button>
+        <button type="button" class="secondary" id="openOverview">Gesamtübersicht</button>
+      </div>
+      <button type="button" class="secondary" id="undoReset" style="display:none;">Zurücksetzen rückgängig machen</button>
+    </div>
+    <div class="card">
+      <h2>Layup-Zone (<span class="unitlbl">m</span>)</h2>
+      <div class="row">
+        <div><label for="tminCard">Minimum</label><input type="number" id="tminCard"></div>
+        <div><label for="tmaxCard">Maximum</label><input type="number" id="tmaxCard"></div>
+      </div>
+      <button type="button" id="calc">Schlägerfolge berechnen</button>
+    </div>
+    <div class="card result" id="resultCard" style="display:none;">
+      <h2>Vorschlag</h2>
+      <div id="shots"></div>
+      <div class="rest" id="restLine"></div>
+      <div class="reco" id="recoLine"></div>
+    </div>
+    <div class="hint">Alle hinterlegten Längen sind gegen mindestens zwei unabhängige Scorecard-Quellen abgeglichen (Summen stimmen mit den offiziellen Gesamtlängen überein). Cabopino und Los Flamingos haben offiziell keinen Weiß- bzw. Blau-Abschlag; bei Los Arqueros existiert ein Blau-Abschlag, aber keine veröffentlichte Loch-für-Loch-Aufteilung dafür. Vor Ort trotzdem die ausgehändigte Karte gegenprüfen.</div>
+  </div>
+
+  <div class="screen" id="screenOverview">
+    <div class="topbar">
+      <button type="button" class="navbtn" id="overviewBack" aria-label="Zurück"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <h1 id="overviewCourseName">Scorekarte</h1>
+    </div>
+    <div class="card">
+      <div id="overviewTable"></div>
+    </div>
+    <div class="note" id="overviewHcpNote"></div>
+    <div class="hint">Zeigt alle Bahnen des gewählten Platzes mit Par, Länge und – soweit eingetragen – Schlägen, Differenz zu Par und Putts. Tippe auf eine Bahn, um Schläge oder Putts nachträglich zu korrigieren. Punkte/Kreise zeigen die Differenz zu Par, kleine Punkte die Vorgabenstriche je Bahn (sofern Course Rating, Slope und Vorgabe-Rang für den Platz/Abschlag hinterlegt sind). Nicht gespielte Bahnen bleiben leer.</div>
+  </div>
+
+  <div class="sheet-overlay" id="sheetOverlay">
+    <div class="sheet">
+      <div class="sheet-handle"></div>
+      <h2 id="sheetTitle">Loch korrigieren</h2>
+      <div class="holegrid" id="sheetHoleGrid"></div>
+      <div class="sheet-editrow">
+        <div>
+          <label for="sheetScore">Schläge</label>
+          <input type="number" id="sheetScore" min="1">
+        </div>
+        <div>
+          <label for="sheetPutts">Putts</label>
+          <input type="number" id="sheetPutts" min="0">
+        </div>
+      </div>
+      <button type="button" class="secondary sheet-close" id="sheetClose">Fertig</button>
+    </div>
+  </div>
+
+</div>
+<script src="app1.js"></script><script src="app2.js"></script><script src="app3a.js"></script><script src="app3b.js"></script>
+</body>
+</html>
+
