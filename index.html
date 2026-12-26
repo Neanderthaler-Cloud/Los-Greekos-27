@@ -35,7 +35,7 @@
       <input type="text" id="obName" placeholder="Name">
       <label for="obHcp">Handicap-Index</label>
       <input type="number" id="obHcp" step="0.1" placeholder="z. B. 18.4">
-      <div class="note">Der Handicap-Index wird für Stableford-/Nettoscore-Anzeigen in der Übersicht verwendet, sobald für einen Platz Course Rating, Slope und Vorgabe-Rang hinterlegt sind. Beides lässt sich später jederzeit in den Einstellungen ändern.</div>
+      <div class="note">Der Handicap-Index wird für Stableford-/Nettoscore-Anzeigen in der Übersicht verwendet, sobald für einen Platz Course Rating, Slope und Vorgabe-Rang hinterlegt sind. Ein negativer Wert steht für ein Plus-Handicap und ist gültig. Beides lässt sich später jederzeit in den Einstellungen ändern.</div>
     </div>
     <button type="button" id="obSave">Los geht's</button>
   </div>
@@ -84,6 +84,7 @@
         <div><div class="n mono" id="scoreHoles">–</div><div class="l">Löcher</div></div>
       </div>
     </div>
+    <button type="button" id="undoCourseReset" class="secondary" style="display:none;">Platzwechsel-Reset rückgängig machen</button>
     <button type="button" id="toHole" disabled>Weiter zur Scorekarte →</button>
     <div class="greek-rule" style="margin-top:20px;"></div>
   </div>
@@ -105,7 +106,7 @@
         <input type="text" id="playerName" placeholder="Name">
         <label for="playerHcp">Handicap-Index</label>
         <input type="number" id="playerHcp" step="0.1" placeholder="z. B. 18.4">
-        <div class="note">Wird für die Stableford-/Nettoscore-Berechnung in der Übersicht genutzt, sofern für den gewählten Platz und Abschlag Course Rating, Slope und Vorgabe-Rang hinterlegt sind.</div>
+        <div class="note">Wird für die Stableford-/Nettoscore-Berechnung in der Übersicht genutzt, sofern für den gewählten Platz und Abschlag Course Rating, Slope und Vorgabe-Rang hinterlegt sind. Ein negativer Wert steht für ein Plus-Handicap und ist gültig. Wird das Feld geleert, fragt die App vor dem Speichern noch einmal nach.</div>
       </div>
     </div>
     <div class="subpanel active" id="panelEntfernungen">
@@ -154,6 +155,7 @@
         <div class="chiprow" data-group="wedges"></div>
       </div>
       <div class="note">Tippen zum An- und Abwählen. Zeigt, was tatsächlich im Bag steckt – unabhängig von den Entfernungen oben.</div>
+      <div class="meta mono" id="bagCounter" style="margin-top:6px;"></div>
     </div>
     <div class="hint">Dieses Profil gilt für dieses Gerät und bleibt gespeichert. Jeder Mitspieler trägt seine eigenen Werte auf seinem eigenen Handy ein. Die Entfernungen werden nur für Schläger abgefragt, die im Bag aktiv sind.</div>
   </div>
@@ -181,6 +183,7 @@
         <div>
           <label for="length">Bahnlänge (<span class="unitlbl">m</span>)</label>
           <input type="number" id="length">
+          <div class="note" id="lengthEffNote" style="margin-top:4px;"></div>
         </div>
       </div>
       <label>Fahnenposition (heutiges Pin-Sheet)</label>
@@ -261,6 +264,7 @@
       <div id="overviewTable"></div>
     </div>
     <div class="note" id="overviewHcpNote"></div>
+    <button type="button" class="secondary" id="shareOverview">Runde teilen / kopieren</button>
     <div class="hint">Zeigt alle Bahnen des gewählten Platzes mit Par, Länge und – soweit eingetragen – Schlägen, Differenz zu Par und Putts. Tippe auf eine Bahn, um Schläge oder Putts nachträglich zu korrigieren. Punkte/Kreise zeigen die Differenz zu Par, kleine Punkte die Vorgabenstriche je Bahn (sofern Course Rating, Slope und Vorgabe-Rang für den Platz/Abschlag hinterlegt sind). Nicht gespielte Bahnen bleiben leer.</div>
   </div>
 
@@ -280,6 +284,17 @@
         </div>
       </div>
       <button type="button" class="secondary sheet-close" id="sheetClose">Fertig</button>
+    </div>
+  </div>
+
+  <div class="sheet-overlay" id="courseSwitchOverlay">
+    <div class="sheet">
+      <div class="sheet-handle"></div>
+      <h2 id="courseSwitchTitle">Platz wechseln</h2>
+      <p class="note" id="courseSwitchText"></p>
+      <button type="button" id="courseSwitchContinue">Fortsetzen (Ergebnisse behalten)</button>
+      <button type="button" class="secondary" id="courseSwitchRestart">Neu starten (Ergebnisse löschen)</button>
+      <button type="button" class="secondary" id="courseSwitchCancel">Abbrechen (nichts ändern)</button>
     </div>
   </div>
 

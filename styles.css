@@ -87,6 +87,8 @@ button:disabled{opacity:0.4;box-shadow:none;transform:none;}
 .ovdots span{width:4px;height:4px;border-radius:999px;background:var(--accent);display:block;}
 .ovputts{width:26px;flex:none;color:var(--muted);font-size:0.78rem;text-align:right;}
 .ovstbl{width:28px;flex:none;color:var(--accent);font-weight:700;font-size:0.85rem;text-align:right;}
+.ovrow .ovsi{width:22px;flex:none;color:var(--muted);font-size:0.68rem;text-align:center;}
+.ovrow .ovnet{width:30px;flex:none;color:var(--text);font-weight:600;font-size:0.8rem;text-align:right;}
 .sheet-overlay{position:fixed;inset:0;background:rgba(4,14,3,0.55);display:none;align-items:flex-end;justify-content:center;z-index:50;}
 .sheet-overlay.active{display:flex;}
 .sheet{width:100%;max-width:560px;max-height:82vh;overflow-y:auto;background:var(--panel);border-top-left-radius:22px;border-top-right-radius:22px;border:1.5px solid var(--border);border-bottom:none;padding:16px 18px calc(22px + env(safe-area-inset-bottom,0px));box-shadow:0 -14px 30px rgba(4,14,3,0.5);}
