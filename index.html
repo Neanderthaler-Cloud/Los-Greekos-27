@@ -287,6 +287,19 @@
     </div>
   </div>
 
+  <div class="sheet-overlay pdf-overlay" id="yardageOverlay">
+    <div class="sheet pdf-sheet">
+      <div class="pdf-bar">
+        <h2 id="yardageOverlayTitle">Yardagebook</h2>
+        <button type="button" class="navbtn" id="yardageClose" aria-label="Schließen">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <iframe id="yardageFrame" class="pdf-frame" src="" title="Yardagebook"></iframe>
+      <div class="note pdf-fallback"><a id="yardageOverlayLink" href="#" target="_blank" rel="noopener" style="color:var(--accent);">Falls die Vorschau leer bleibt: in neuem Tab öffnen ↗</a></div>
+    </div>
+  </div>
+
   <div class="sheet-overlay" id="courseSwitchOverlay">
     <div class="sheet">
       <div class="sheet-handle"></div>
