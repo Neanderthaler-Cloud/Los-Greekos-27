@@ -92,6 +92,14 @@ button:disabled{opacity:0.4;box-shadow:none;transform:none;}
 .sheet{width:100%;max-width:560px;max-height:82vh;overflow-y:auto;background:var(--panel);border-top-left-radius:22px;border-top-right-radius:22px;border:1.5px solid var(--border);border-bottom:none;padding:16px 18px calc(22px + env(safe-area-inset-bottom,0px));box-shadow:0 -14px 30px rgba(4,14,3,0.5);}
 .sheet-handle{width:40px;height:4px;border-radius:999px;background:var(--border);margin:0 auto 14px;}
 .sheet h2{margin:0 0 12px;font-size:1.05rem;font-family:"Fraunces","IBM Plex Sans Condensed",serif;}
+.pdf-overlay{align-items:stretch;justify-content:stretch;}
+.pdf-overlay .pdf-sheet{width:100%;max-width:720px;max-height:100%;height:100%;margin:0 auto;border-radius:0;border:none;box-shadow:none;padding:0;display:flex;flex-direction:column;overflow:hidden;}
+.pdf-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex:none;padding:calc(10px + env(safe-area-inset-top,0px)) 14px 10px;border-bottom:1.5px solid var(--border);}
+.pdf-bar h2{margin:0;font-size:1rem;}
+.pdf-bar .navbtn{width:40px;height:40px;}
+.pdf-bar .navbtn svg{width:18px;height:18px;}
+.pdf-frame{flex:1;width:100%;border:0;background:#fff;}
+.pdf-fallback{flex:none;margin:0;padding:8px 14px calc(10px + env(safe-area-inset-bottom,0px));text-align:center;}
 .holegrid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:6px;}
 .holegrid button{margin:0;padding:10px 0;border-radius:var(--r-sm);font-size:0.95rem;font-weight:700;}
 .holegrid button.cur{box-shadow:0 0 0 2px var(--accent) inset;}
