@@ -72,6 +72,7 @@ function fmtRatingList(ratings){
   return '<div class="ratingchip"><b>'+TEE_LABELS[k]+'</b>CR '+r.cr.toFixed(1)+' · Slope '+r.slope+'</div>';
  }).join("");
 }
+const CLUB_MAPS={arqueros:"https://www.ariad.golf/embed/courses/los-arqueros-golf-country-club-benahavis-andalucia--df76050d-2d34-5f3f-908d-d16623fed3af/3d"};
 function renderClubInfo(){
  const c=currentCourse();
  const isLQ=c.id.indexOf("lq_")===0;
@@ -101,6 +102,15 @@ function renderClubInfo(){
  }else{
   const list=fmtRatingList(c.ratings);
   ratingBox.innerHTML=list?'<div class="ratinggrid">'+list+'</div>':'<div class="shot">Für diesen Platz liegt uns noch kein Course Rating vor.</div>';
+ }
+ const mapUrl=CLUB_MAPS[c.id];
+ const mapCard=$("clubInfoMapCard");
+ if(mapUrl){
+  $("clubInfoMap").innerHTML='<iframe src="'+mapUrl+'" title="'+entry.title+' interaktive 3D-Platzkarte" loading="lazy" allow="fullscreen"></iframe>';
+  mapCard.style.display="block";
+ }else{
+  $("clubInfoMap").innerHTML="";
+  mapCard.style.display="none";
  }
 }
 $("openClubInfo").addEventListener("click",()=>{renderClubInfo();showScreen("screenClubInfo")});
