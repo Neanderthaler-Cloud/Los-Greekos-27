@@ -177,6 +177,7 @@
         <span class="badge mono" id="holeBadge">01</span>
       </div>
       <span class="meta mono" id="metaLine">–</span>
+      <button type="button" class="secondary" id="openClubInfo" style="margin:4px 0 12px;">Platz-Info</button>
       <label for="holeJump">Loch direkt wählen</label>
       <select id="holeJump"></select>
       <div class="row">
@@ -253,6 +254,29 @@
       <div class="reco" id="recoLine"></div>
     </div>
     <div class="hint">Alle hinterlegten Längen sind gegen mindestens zwei unabhängige Scorecard-Quellen abgeglichen (Summen stimmen mit den offiziellen Gesamtlängen überein). Cabopino und Los Flamingos haben offiziell keinen Weiß- bzw. Blau-Abschlag; bei Los Arqueros existiert ein Blau-Abschlag, aber keine veröffentlichte Loch-für-Loch-Aufteilung dafür. Vor Ort trotzdem die ausgehändigte Karte gegenprüfen.</div>
+  </div>
+
+  <div class="screen" id="screenClubInfo">
+    <div class="topbar">
+      <button type="button" class="navbtn" id="clubInfoBack" aria-label="Zurück"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <h1 id="clubInfoName">Platz</h1>
+      <span style="width:40px"></span>
+    </div>
+    <div class="card">
+      <div class="clubinfo-art" id="clubInfoArt"></div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <h2>Über den Platz</h2>
+      </div>
+      <div class="result" id="clubInfoText"></div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <h2>Course Rating</h2>
+      </div>
+      <div class="result" id="clubInfoRating"></div>
+    </div>
   </div>
 
   <div class="screen" id="screenOverview">
