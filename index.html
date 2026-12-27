@@ -173,7 +173,7 @@
       </button>
     </div>
     <div class="quickjump" id="cardQuickjump">
-      <button type="button" class="chip" data-jump="bahnCard">Bahn</button>
+      <button type="button" class="chip" data-jump="bahnCard">Hoyo</button>
       <button type="button" class="chip" data-jump="sketchCard">Skizze</button>
       <button type="button" class="chip" data-jump="greenCard">Grün</button>
       <button type="button" class="chip" data-jump="tacticsCard">Taktik</button>
@@ -181,19 +181,15 @@
     </div>
     <div class="card" id="bahnCard">
       <div class="card-head">
-        <h2>Bahn</h2>
+        <h2>Hoyo</h2>
+        <span class="meta mono" id="lengthBadge"></span>
         <span class="badge mono" id="holeBadge">01</span>
       </div>
       <span class="meta mono" id="metaLine">–</span>
+      <div class="note" id="lengthEffNote" style="margin-top:4px;"></div>
+      <input type="hidden" id="length">
       <label for="holeJump">Loch direkt wählen</label>
       <select id="holeJump"></select>
-      <div class="row">
-        <div>
-          <label for="length">Bahnlänge (<span class="unitlbl">m</span>)</label>
-          <input type="number" id="length">
-          <div class="note" id="lengthEffNote" style="margin-top:4px;"></div>
-        </div>
-      </div>
       <label>Fahnenposition (heutiges Pin-Sheet)</label>
       <div class="chiprow pinrow" id="pinRow">
         <button type="button" class="chip" data-pin="F">Vorne</button>
@@ -211,7 +207,7 @@
       </div>
       <div class="navrow">
         <button type="button" class="secondary" id="resetRound">Runde zurücksetzen</button>
-        <button type="button" class="secondary" id="openOverview">Gesamtübersicht</button>
+        <button type="button" class="secondary" id="openOverview">Scorecard</button>
       </div>
       <button type="button" class="secondary" id="undoReset" style="display:none;">Zurücksetzen rückgängig machen</button>
     </div>
