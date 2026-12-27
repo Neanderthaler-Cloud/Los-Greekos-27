@@ -18,7 +18,7 @@ const CLUB_INFO={
   theme:{sky:["#f1e7d3","#faf3e3"],sun:"#f6d98a",mountains:true,water:false,hills:["#9a9a5e","#7a7a44"],trees:"#5e5a34",valley:true}},
  flamingos:{title:"Los Flamingos Golf",
   text:"Los Flamingos Golf gehört zum Villa-Padierna-Resort in Benahavís und wurde 2001 von Antonio García Garrido entworfen. Auf gut 5.700 Metern und Par 71 verbindet der Platz toskanisch anmutende Landschaftsgestaltung mit Zypressen, Olivenbäumen und Pinien vor Bergen und Mittelmeer. Zwischen 2002 und 2004 war er Schauplatz der European Senior Tour, 2010 der Ladies European Tour. Die bewusst moderate Länge macht ihn zu einem Platz, bei dem Platzierung wichtiger ist als Schlagweite.",
-  theme:{sky:["#f8edd9","#fdf7ea"],sun:"#f7d98f",mountains:true,water:true,hills:["#8c9a63","#6c7a43"],trees:"#55622f",cypress:true}}
+  photo:{src:"club-flamingos.jpg",alt:"Luftbild von Los Flamingos mit dem Villa-Padierna-Hotel und Zypressenreihen",credit:"Eigenes Foto"}}
 };
 const CLUB_INFO_LQ={title:"La Quinta Golf & Country Club",
  text:"La Quinta Golf & Country Club in Benahavís besteht aus drei neun Loch umfassenden Schleifen – San Pedro, Ronda und Guadaiza –, entworfen von Antonio García Garrido und Ryder-Cup-Sieger Manuel Piñero. Die Anlage liegt oberhalb des Golf Valley von Marbella und verlangt auf welligem Gelände Treffsicherheit und Kondition. 2011 war sie Schauplatz des Spanish Open der Ladies European Tour, 2018 des Saisonfinales der Tour. Zur Bewässerung von Fairways und Grüns nutzt La Quinta ausschließlich aufbereitetes Wasser.",
