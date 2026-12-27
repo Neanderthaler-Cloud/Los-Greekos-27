@@ -172,7 +172,14 @@
         </svg>
       </button>
     </div>
-    <div class="card">
+    <div class="quickjump" id="cardQuickjump">
+      <button type="button" class="chip" data-jump="bahnCard">Bahn</button>
+      <button type="button" class="chip" data-jump="sketchCard">Skizze</button>
+      <button type="button" class="chip" data-jump="greenCard">Grün</button>
+      <button type="button" class="chip" data-jump="tacticsCard">Taktik</button>
+      <button type="button" class="chip" data-jump="calcCard">Ergebnis</button>
+    </div>
+    <div class="card" id="bahnCard">
       <div class="card-head">
         <h2>Bahn</h2>
         <span class="badge mono" id="holeBadge">01</span>
@@ -208,7 +215,7 @@
       </div>
       <button type="button" class="secondary" id="undoReset" style="display:none;">Zurücksetzen rückgängig machen</button>
     </div>
-    <div class="card">
+    <div class="card" id="sketchCard">
       <div class="card-head">
         <h2>Lochskizze</h2>
       </div>
@@ -219,13 +226,13 @@
       <button type="button" class="secondary" id="mapBtn" style="margin-top:10px;">3D-Platzkarte öffnen ↗</button>
       <div class="note" id="mapNote" style="margin-top:6px;"></div>
     </div>
-    <div class="card">
+    <div class="card" id="greenCard">
       <div class="card-head">
         <h2>Grünlesehilfe</h2>
       </div>
       <div id="greenInfoBox" class="result"></div>
     </div>
-    <div class="card">
+    <div class="card" id="tacticsCard">
       <div class="card-head">
         <h2>Taktik</h2>
       </div>
@@ -236,7 +243,7 @@
       <div id="tacticsBox" class="result"></div>
       <div class="note">Eigene Platznotizen (Stand Februar), bezogen auf Mitte/Weiß-Tee – ergänzt die automatische Schlägerfolge unten, ersetzt aber nicht den Blick aufs Pin-Sheet vor Ort. Die Variante „Kurzer Schläger" passt die Hinweise auf einen Driver mit rund 175 m Carry an.</div>
     </div>
-    <div class="card">
+    <div class="card" id="calcCard">
       <h2>Schlägerfolge</h2>
       <button type="button" id="calc">Schlägerfolge berechnen</button>
       <div class="note">Nutzt die Layup-Zone aus den Einstellungen (Reiter „Entfernungen").</div>
