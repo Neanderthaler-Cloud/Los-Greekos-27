@@ -175,7 +175,6 @@
     <div class="quickjump" id="cardQuickjump">
       <button type="button" class="chip" data-jump="bahnCard">Hoyo</button>
       <button type="button" class="chip" data-jump="sketchCard">Skizze</button>
-      <button type="button" class="chip" data-jump="greenCard">Grün</button>
       <button type="button" class="chip" data-jump="tacticsCard">Taktik</button>
       <button type="button" class="chip" data-jump="calcCard">Ergebnis</button>
     </div>
@@ -215,18 +214,17 @@
       <div class="card-head">
         <h2>Lochskizze</h2>
       </div>
-      <div class="holesketch" id="holeSketch"></div>
+      <div class="holesketch-wrap">
+        <div class="holesketch" id="holeSketch"></div>
+        <button type="button" class="greenhelp-btn" id="greenHelpBtn" aria-label="Grünlesehilfe öffnen">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 15c3-4 6-4 9 0s6 4 9 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4 9c3-4 6-4 9 0s6 4 9 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
       <div class="note">Schematische Orientierungsskizze (Par, Länge, grobe Form) – keine vermessene Darstellung des realen Lochverlaufs.</div>
       <button type="button" class="secondary" id="yardageBtn">Yardagebook öffnen</button>
       <div class="note" id="yardageNote" style="margin-top:6px;"></div>
       <button type="button" class="secondary" id="mapBtn" style="margin-top:10px;">3D-Platzkarte öffnen ↗</button>
       <div class="note" id="mapNote" style="margin-top:6px;"></div>
-    </div>
-    <div class="card" id="greenCard">
-      <div class="card-head">
-        <h2>Grünlesehilfe</h2>
-      </div>
-      <div id="greenInfoBox" class="result"></div>
     </div>
     <div class="card" id="tacticsCard">
       <div class="card-head">
@@ -346,6 +344,15 @@
       <button type="button" id="courseSwitchContinue">Fortsetzen (Ergebnisse behalten)</button>
       <button type="button" class="secondary" id="courseSwitchRestart">Neu starten (Ergebnisse löschen)</button>
       <button type="button" class="secondary" id="courseSwitchCancel">Abbrechen (nichts ändern)</button>
+    </div>
+  </div>
+
+  <div class="sheet-overlay" id="greenHelpOverlay">
+    <div class="sheet">
+      <div class="sheet-handle"></div>
+      <h2>Grünlesehilfe</h2>
+      <div id="greenHelpBox" class="result"></div>
+      <button type="button" class="secondary sheet-close" id="greenHelpClose">Schließen</button>
     </div>
   </div>
 
