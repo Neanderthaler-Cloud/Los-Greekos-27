@@ -9,7 +9,7 @@ const CLUB_INFO={
   photo:{src:"club-cabopino.jpg",alt:"Grün am Wasser in Cabopino, Blick auf Mittelmeer und Berge",credit:"Eigenes Foto"}},
  santamaria:{title:"Santa María Golf & Country Club",
   text:"Santa María Golf liegt nahe dem Hotel Don Carlos zwischen Málaga und Marbella, mitten in einem Pinien- und Korkeichenwald. Ende der 1980er-Jahre trieb eine Gruppe um den Ingenieur Colin Mosely den Bau der Anlage voran, der zweite Neun eröffnete im November 1996. Der Platz gilt als einer der schönsten und traditionsreichsten an der Costa del Sol, weitgehend unverbaut und sehr naturnah. Dichter Baumbestand säumt fast jedes Loch und sorgt für ein ruhiges, fast waldiges Spielgefühl.",
-  theme:{sky:["#e3efdd","#f4f9ee"],sun:"#f3e49a",mountains:false,water:false,hills:["#3f6b3a","#2c4f28"],trees:"#24401f",dense:true}},
+  photo:{src:"club-santamaria.jpg",alt:"Clubhaus von Santa María am See mit Springbrunnen",credit:"Eigenes Foto"}},
  higueron:{title:"Higuerón Golf",
   text:"Higuerón Golf in Marbella ging 1994 als Marbella Golf Country Club an den Start, entworfen von Robert Trent Jones Sr. Higuerón Developments hat die Anlage inzwischen übernommen und baut sie zum Higuerón Marbella Golf Resort mit Waldorf-Astoria-Anbindung um. Der Umbau des Platzes liegt in den Händen von Robert Trent Jones Jr., der Charakter bleibt ein Par-72-Layout mit welligem Gelände. Schnelle Grüns, gut platzierte Bunker und mehrere wasserumspielte Löcher prägen die Runde.",
   theme:{sky:["#dde9f1","#eff6fa"],sun:"#f0e3a0",mountains:true,water:true,hills:["#73985f","#527544"],trees:"#3c5631"}},
@@ -22,7 +22,7 @@ const CLUB_INFO={
 };
 const CLUB_INFO_LQ={title:"La Quinta Golf & Country Club",
  text:"La Quinta Golf & Country Club in Benahavís besteht aus drei neun Loch umfassenden Schleifen – San Pedro, Ronda und Guadaiza –, entworfen von Antonio García Garrido und Ryder-Cup-Sieger Manuel Piñero. Die Anlage liegt oberhalb des Golf Valley von Marbella und verlangt auf welligem Gelände Treffsicherheit und Kondition. 2011 war sie Schauplatz des Spanish Open der Ladies European Tour, 2018 des Saisonfinales der Tour. Zur Bewässerung von Fairways und Grüns nutzt La Quinta ausschließlich aufbereitetes Wasser.",
- theme:{sky:["#eae2f0","#f7f2fb"],sun:"#f0d9ea",mountains:true,water:false,hills:["#7a7a4e","#5a5a34"],trees:"#4a4a2e",threeLoops:true}};
+ photo:{src:"club-laquinta.jpg",alt:"Palmen und Teich auf der Anlage von La Quinta",credit:"Eigenes Foto"}};
 function buildClubScene(t){
  const W=320,H=220;
  const id="g"+Math.random().toString(36).slice(2,8);
