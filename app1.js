@@ -77,7 +77,7 @@ const COURSES = [
    La Quinta Ronda/B, La Quinta Guadaiza/C), nur San Pedro (A) fehlt weiterhin. */
 const HOLE_TACTICS = {
  santana:[
-  "Dogleg nach rechts mit Bunkern an der rechten Seite – links davon anspielen und auf rund 180 m vorlegen. Das Grün fällt von hinten nach vorne und von rechts nach links; kurz und rechts der Fahne bleiben.",
+  "Dogleg nach rechts mit Bunkern an der rechten Seite – links davon anspielen; der Drive sollte rund 180 m weit fliegen, dann bleiben rund 105 m zum Grün. Das Grün fällt von hinten nach vorne und von rechts nach links; kurz und rechts der Fahne bleiben.",
   "Dieses Par 3 heißt „The Lake”: Ein See mit Steinmauer bewacht die linke Grünseite, rechts liegen ein flacher Bunker und ein sicherer Bailout – im Zweifel rechts der Fahne bleiben und notfalls kurz vorlegen.",
   "Leichtes Dogleg rechts; Fairwaybunker rechts in Schlagweite meiden. Auf die linken Bunker rund 100 m vor dem Grün zielen. Links vom erhöhten Grün ist Aus; bei Unsicherheit rechts bailen.",
   "Bunker rechts bei rund 250 m – links davon anspielen. Eine steingefasste Schlucht rund 60 m vorm Grün verengt das Fairway auf 15 m, daher vorlegen. Rechts vom Grün ist Gefahr; das stark gewellte Grün auf die Mitte anspielen.",
@@ -104,7 +104,7 @@ const HOLE_TACTICS = {
   "Enge Bahn mit Bäumen beidseitig, rechts ist die Grenze nur rot gekennzeichnet (kein Aus) – großzügig spielen und notfalls eine Fünf akzeptieren; das lange, schmale Grün hat drei Bunker kurz davor.",
   "Steil bergauf, spielt wie fast 300 m – Netze schützen die Häuser, den Drive links halten. Vorne rechts liegt ein Bunker, vorne links ist offen; das schnelle Grün fällt von hinten nach vorne.",
   "Von Bäumen gesäumt, verengt sich zum Grün – Bunker kurz links; das zur Abschlagrichtung angewinkelte Grün hat eine Stufe in der Mitte.",
-  "Bergauf-Dogleg rechts durch Pinien – sicher zur Ecke auf rund 180 m spielen und rund 100 m übrig lassen. Die Ecke bei ca. 220 m abzuschneiden ist nicht ratsam; am Eingang rechts liegt ein Bunker.",
+  "Bergauf-Dogleg rechts durch Pinien – sicher zur Ecke auf rund 180 m spielen und rund 85 m übrig lassen. Die Ecke bei ca. 220 m abzuschneiden ist nicht ratsam; am Eingang rechts liegt ein Bunker.",
   "Bergauf-Dogleg links, breites Fairway mit Pinien beidseitig – Präzision zählt mehr als Länge, denn der Anstieg kostet zwei bis drei Schläger mehr. Das Grün fällt von vorne nach hinten, mit einer Stufe in der Mitte.",
   "Bergab mit Pinien beidseitig – die aggressive Linie weit rechts bringt Bunkerrisiko, sicherer ist die Ecke des sanften Rechtsdoglegs auf rund 200 m. Das kleine Grün ist mehrstufig.",
   "Bergab-Dogleg links, rechts Fluss und Aus, links Pinien – auf rund 200 m zur Ecke vorlegen; das lange, schmale Grün hat rechts einen tiefen Bunker mit Stufe.",
@@ -142,7 +142,7 @@ const HOLE_TACTICS = {
   "Erhöhter Abschlag – ein Teich liegt vorm Grün, Flugbälle sind daher Pflicht. Vier Bunker umgeben das kleine Grün; das rechte Viertel des Grüns anspielen. Drei-Putts sind häufig.",
   "Dogleg rechts mit einer baumbestandenen Schlucht zwischen Abschlag und Grün – der sichere Weg liegt bei rund 180 m links am Grün vorbei entlang der Fairwaylinie. Zu weit gespielt bleibt ein steiler Chip zurück; kurz oder rechts wird es ernst. Das Putten ist schwierig.",
   "Bergab mit schüsselförmigem Fairway und dichtem Rough beidseitig – bei Unsicherheit lieber kürzer abschlagen für einen längeren zweiten Schlag und Pulls sowie Hooks nach links vermeiden. Links vom Grün zielen und zurückschneiden; das lange, erdnussförmige Grün hat Böschungen, die es schwer treffbar machen.",
-  "Zweistufiges Fairway – die linke, tiefere Seite ist einfacher zu treffen, wird aber jenseits des Cartwegs bestraft; das rechte Plateau gibt den besseren zweiten Schlag. Ein rund 260 m langer Drive nach rechts lässt 200 m mit einem See vorm Grün übrig; Layup-Optionen liegen bei rund 120 m oder näher. Das schmale Grün hat rechts Wasser und dahinter steilen Rough.",
+  "Zweistufiges Fairway – die linke, tiefere Seite ist einfacher zu treffen, wird aber jenseits des Cartwegs bestraft; das rechte Plateau gibt den besseren zweiten Schlag. Mit 175 m Carry bleibt nach dem Abschlag noch deutlich mehr als die halbe Bahn übrig – diese Bahn als Dreischläger einplanen und den zweiten Schlag so setzen, dass vor dem See rund 90–100 m zum Grün bleiben. Das schmale Grün hat rechts Wasser und dahinter steilen Rough.",
   "Steiles Bergab-Dogleg rechts mit einer Schlucht rechts – die Fairwaykuppe liegt bei rund 190 m, darüber hinaus droht ein blinder zweiter Schlag. Das erhöhte Grün ist klein, mit steilem, flauschigem Rough davor; kurz oder rechts verfehlt bleibt ein sehr schwerer Chip.",
   "Wirkt enger, als sie ist – mit dem besten Schläger direkt auf die Fahne zielen, Bunker liegen 30 m kurz-links und 10 m kurz-rechts. Das Fairway ist nahe am Grün am breitesten; ein näherer Abschlag gibt den besseren zweiten Schlag.",
   "Durch seine Lage steht auf diesem Loch meist Gegenwind, sodass die 160 m oft länger spielen als gemessen; einen Schläger mehr einplanen. Außerdem teilt es sich das Grün mit Bahn 18 vor dem Clubhaus. Ein großer Bunker in der Böschung verlangt, den Ball aufs Grün zu tragen. Nach links verzogene Schläge bringen einen schwierigen Pitch; das stark konturierte Grün macht Putts bergauf zur Fahne schwer.",
