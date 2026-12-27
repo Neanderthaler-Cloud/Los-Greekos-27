@@ -72,7 +72,7 @@ function fmtRatingList(ratings){
   return '<div class="ratingchip"><b>'+TEE_LABELS[k]+'</b>CR '+r.cr.toFixed(1)+' · Slope '+r.slope+'</div>';
  }).join("");
 }
-const CLUB_MAPS={arqueros:"https://www.ariad.golf/embed/courses/los-arqueros-golf-country-club-benahavis-andalucia--df76050d-2d34-5f3f-908d-d16623fed3af/3d",flamingos:"https://www.ariad.golf/embed/courses/villa-padierna-golf-club-flamingos-benahavis-andalucia--00fa9dc2-c66f-5bc9-8cd4-c037eb8f8c48/3d",santana:"https://www.ariad.golf/embed/courses/santana-golf-country-club-mijas-costa-andalucia--ba9c7c7a-4003-5c3b-9a72-433e36af340e/3d"};
+const CLUB_MAPS={arqueros:"https://www.ariad.golf/embed/courses/los-arqueros-golf-country-club-benahavis-andalucia--df76050d-2d34-5f3f-908d-d16623fed3af/3d",flamingos:"https://www.ariad.golf/embed/courses/villa-padierna-golf-club-flamingos-benahavis-andalucia--00fa9dc2-c66f-5bc9-8cd4-c037eb8f8c48/3d",santana:"https://www.ariad.golf/embed/courses/santana-golf-country-club-mijas-costa-andalucia--ba9c7c7a-4003-5c3b-9a72-433e36af340e/3d",cabopino:"https://www.ariad.golf/embed/courses/cabopino-golf-marbella-andalucia--6b17fd30-3123-54bd-bb27-42f747fb056a/3d"};
 const CLUB_MAPS_LQ=[{combo:"San Pedro + Guadaiza",url:"https://www.ariad.golf/embed/courses/la-quinta-golf-country-club-san-pedro-guadaiza-benahavis-andalucia--1dcdb343-2556-5fbb-babd-8cc3c650ece0/3d"}];
 function renderClubInfo(){
  const c=currentCourse();
