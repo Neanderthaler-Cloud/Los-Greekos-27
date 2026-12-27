@@ -22,7 +22,9 @@ input[type="number"]{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Men
 .topbar{display:flex;align-items:center;gap:12px;margin:4px 0 16px;padding-bottom:16px;border-bottom:1.5px solid var(--border);}
 .topbar h1{font-size:1.1rem;margin:0;flex:1;color:var(--text);font-family:"Fraunces","IBM Plex Sans Condensed",serif;font-weight:600;}
 .topbar .badge{font-size:1.7rem;font-weight:700;background:linear-gradient(180deg,#b7e07a,var(--accent));color:var(--accent-text);min-width:54px;text-align:center;padding:8px 10px;line-height:1;border-radius:var(--r-md);box-shadow:0 4px 10px rgba(70,140,30,0.3),inset 0 1px 0 rgba(255,255,255,0.5);}
-.card{background:linear-gradient(180deg,rgba(255,255,255,0.055),rgba(255,255,255,0) 45%),var(--panel);border:1.5px solid var(--border);border-radius:var(--r-lg);padding:16px 18px;margin-bottom:22px;box-shadow:0 12px 26px rgba(4,14,3,0.4),inset 0 1px 0 rgba(255,255,255,0.07),inset 0 -1px 0 rgba(0,0,0,0.18);}
+.card{position:relative;background:linear-gradient(180deg,rgba(255,255,255,0.055),rgba(255,255,255,0) 45%),var(--panel);border:1.5px solid var(--border);border-radius:var(--r-lg);padding:16px 18px;margin-bottom:22px;box-shadow:0 12px 26px rgba(4,14,3,0.4),inset 0 1px 0 rgba(255,255,255,0.07),inset 0 -1px 0 rgba(0,0,0,0.18);}
+.backtop-btn{position:absolute;top:14px;right:16px;width:30px;height:30px;padding:0;margin:0;border-radius:999px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,rgba(255,255,255,0.08),rgba(255,255,255,0) 55%),var(--field);border:1.5px solid var(--border);color:var(--muted);box-shadow:0 2px 6px rgba(4,14,3,0.3);}
+.backtop-btn svg{width:16px;height:16px;flex:none;}
 .card-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 10px;margin-bottom:10px;}
 .card h2{font-size:0.95rem;margin:0;color:var(--text);font-weight:600;font-family:"Fraunces","IBM Plex Sans Condensed",serif;flex:1 1 auto;min-width:0;}
 .meta{color:var(--accent);font-size:0.85rem;flex:0 1 auto;white-space:nowrap;}
