@@ -180,7 +180,7 @@
       <button type="button" class="chip" data-jump="calcCard">Ergebnis</button>
     </div>
     <div class="card" id="bahnCard">
-      <div class="card-head">
+      <div class="card-head hoyo-head">
         <h2>Hoyo</h2>
         <span class="badge mono" id="holeBadge">01</span>
       </div>
@@ -200,9 +200,10 @@
         <div><label for="holePutts">Putts</label><input type="number" id="holePutts" min="0"></div>
       </div>
       <span class="meta mono" id="roundMeta">Noch keine Eingabe</span>
-      <div class="navrow holenav">
-        <button type="button" class="secondary" id="holePrev"><span class="arrow">‹</span><span class="lbl">Loch</span></button>
-        <button type="button" class="secondary" id="holeNext"><span class="lbl">Loch</span><span class="arrow">›</span></button>
+      <div class="holestepper">
+        <button type="button" class="navbtn holearrow" id="holePrev" aria-label="Vorheriges Loch"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <span class="holestep-label">Loch <span id="holeStepNum">1</span>/<span id="holeStepTotal">18</span></span>
+        <button type="button" class="navbtn holearrow" id="holeNext" aria-label="Nächstes Loch"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       </div>
       <div class="navrow">
         <button type="button" class="secondary" id="resetRound">Runde zurücksetzen</button>
