@@ -12,7 +12,7 @@ const CLUB_INFO={
   photo:{src:"club-santamaria.jpg",alt:"Clubhaus von Santa María am See mit Springbrunnen",credit:"Eigenes Foto"}},
  higueron:{title:"Higuerón Golf",
   text:"Higuerón Golf in Marbella ging 1994 als Marbella Golf Country Club an den Start, entworfen von Robert Trent Jones Sr. Higuerón Developments hat die Anlage inzwischen übernommen und baut sie zum Higuerón Marbella Golf Resort mit Waldorf-Astoria-Anbindung um. Der Umbau des Platzes liegt in den Händen von Robert Trent Jones Jr., der Charakter bleibt ein Par-72-Layout mit welligem Gelände. Schnelle Grüns, gut platzierte Bunker und mehrere wasserumspielte Löcher prägen die Runde.",
-  theme:{sky:["#dde9f1","#eff6fa"],sun:"#f0e3a0",mountains:true,water:true,hills:["#73985f","#527544"],trees:"#3c5631"}},
+  photo:{src:"club-higueron.jpg",alt:"Clubhaus und Grün von Higuerón Golf mit Palmen",credit:"Eigenes Foto"}},
  arqueros:{title:"Los Arqueros Golf",
   text:"Los Arqueros in Benahavís war 1991 der erste Golfplatz, den Seve Ballesteros an der Costa del Sol entwarf. Der anspruchsvolle Par-71-Platz liegt im Bergland an der Straße von San Pedro nach Ronda, von der aus sich die gesamte Anlage am besten überblicken lässt. Enge Fairways und die topografische Lage verlangen eher nach Präzision als nach reiner Länge. Das Tal um den Platz bleibt dabei spürbar naturbelassen.",
   theme:{sky:["#f1e7d3","#faf3e3"],sun:"#f6d98a",mountains:true,water:false,hills:["#9a9a5e","#7a7a44"],trees:"#5e5a34",valley:true}},
