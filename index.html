@@ -206,6 +206,8 @@
       <div class="note">Schematische Orientierungsskizze (Par, Länge, grobe Form) – keine vermessene Darstellung des realen Lochverlaufs.</div>
       <button type="button" class="secondary" id="yardageBtn">Yardagebook öffnen</button>
       <div class="note" id="yardageNote" style="margin-top:6px;"></div>
+      <button type="button" class="secondary" id="mapBtn" style="margin-top:10px;">3D-Platzkarte öffnen ↗</button>
+      <div class="note" id="mapNote" style="margin-top:6px;"></div>
     </div>
     <div class="card">
       <div class="card-head">
@@ -326,6 +328,18 @@
         </button>
       </div>
       <div class="pdf-scroll" id="yardageScroll"><div class="pdf-pages" id="yardagePages"></div></div>
+    </div>
+  </div>
+
+  <div class="sheet-overlay pdf-overlay" id="mapOverlay">
+    <div class="sheet pdf-sheet">
+      <div class="pdf-bar">
+        <h2 id="mapOverlayTitle">3D-Platzkarte</h2>
+        <button type="button" class="navbtn" id="mapClose" aria-label="Schließen">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="pdf-scroll" id="mapScroll"><div id="mapContent"></div></div>
     </div>
   </div>
 

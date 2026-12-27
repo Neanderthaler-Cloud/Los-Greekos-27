@@ -119,3 +119,7 @@ button:disabled{opacity:0.4;box-shadow:none;transform:none;}
 .ratingchip b{display:block;font-size:0.72rem;color:var(--muted);font-weight:600;letter-spacing:.02em;margin-bottom:2px;}
 .clubinfo-map{margin-top:2px;border-radius:var(--r-md);overflow:hidden;box-shadow:inset 0 2px 6px rgba(0,0,0,0.3);background:var(--field);}
 .clubinfo-map iframe{width:100%;height:420px;display:block;border:0;}
+#mapContent{padding:12px;box-sizing:border-box;}
+#mapContent iframe{width:100%;height:calc(100vh - 130px);display:block;border:0;border-radius:var(--r-md);margin-bottom:14px;}
+#mapContent iframe:last-child{margin-bottom:0;}
+#mapContent .note{color:#f7f5ea;}
