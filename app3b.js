@@ -15,7 +15,7 @@ const CLUB_INFO={
   photo:{src:"club-higueron.jpg",alt:"Clubhaus und Grün von Higuerón Golf mit Palmen",credit:"Eigenes Foto"}},
  arqueros:{title:"Los Arqueros Golf",
   text:"Los Arqueros in Benahavís war 1991 der erste Golfplatz, den Seve Ballesteros an der Costa del Sol entwarf. Der anspruchsvolle Par-71-Platz liegt im Bergland an der Straße von San Pedro nach Ronda, von der aus sich die gesamte Anlage am besten überblicken lässt. Enge Fairways und die topografische Lage verlangen eher nach Präzision als nach reiner Länge. Das Tal um den Platz bleibt dabei spürbar naturbelassen.",
-  theme:{sky:["#f1e7d3","#faf3e3"],sun:"#f6d98a",mountains:true,water:false,hills:["#9a9a5e","#7a7a44"],trees:"#5e5a34",valley:true}},
+  photo:{src:"club-arqueros.jpg",alt:"Putting Green und Clubhaus von Los Arqueros Golf",credit:"Eigenes Foto"}},
  flamingos:{title:"Los Flamingos Golf",
   text:"Los Flamingos Golf gehört zum Villa-Padierna-Resort in Benahavís und wurde 2001 von Antonio García Garrido entworfen. Auf gut 5.700 Metern und Par 71 verbindet der Platz toskanisch anmutende Landschaftsgestaltung mit Zypressen, Olivenbäumen und Pinien vor Bergen und Mittelmeer. Zwischen 2002 und 2004 war er Schauplatz der European Senior Tour, 2010 der Ladies European Tour. Die bewusst moderate Länge macht ihn zu einem Platz, bei dem Platzierung wichtiger ist als Schlagweite.",
   photo:{src:"club-flamingos.jpg",alt:"Luftbild von Los Flamingos mit dem Villa-Padierna-Hotel und Zypressenreihen",credit:"Eigenes Foto"}}
