@@ -193,6 +193,11 @@
         <button type="button" class="chip" data-pin="M">Mitte</button>
         <button type="button" class="chip" data-pin="B">Hinten</button>
       </div>
+      <span class="meta mono" id="roundMeta">Noch keine Eingabe</span>
+      <div class="row">
+        <div><label for="holeScore">Schläge</label><input type="number" id="holeScore" min="1"></div>
+        <div><label for="holePutts">Putts</label><input type="number" id="holePutts" min="0"></div>
+      </div>
       <div class="navrow">
         <button type="button" class="secondary" id="holePrev">‹ Loch</button>
         <button type="button" class="secondary" id="holeNext">Loch ›</button>
@@ -228,12 +233,7 @@
     </div>
     <div class="card">
       <div class="card-head">
-        <h2>Ergebnis</h2>
-      </div>
-      <span class="meta mono" id="roundMeta">Noch keine Eingabe</span>
-      <div class="row">
-        <div><label for="holeScore">Schläge</label><input type="number" id="holeScore" min="1"></div>
-        <div><label for="holePutts">Putts</label><input type="number" id="holePutts" min="0"></div>
+        <h2>Runde</h2>
       </div>
       <div class="navrow">
         <button type="button" class="secondary" id="resetRound">Runde zurücksetzen</button>
