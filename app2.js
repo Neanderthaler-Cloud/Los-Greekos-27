@@ -96,7 +96,7 @@ const HOLE_TACTICS_SHORT = {
   "Driver und zweiter Schlag Richtung der linken Bunker bleiben der Plan; den riskanten direkten Angriff aufs Grün sollte man bei 175 m Carry aber meiden und stattdessen kontrolliert vorlegen.",
   "Der Driver kann angstfrei gespielt werden, deutlich links halten – Hazard rechts kommt dann kaum ins Spiel.",
   "Den Driver konsequent spielen und das Grün von rechts anspielen – Aus liegt rechts und hinterm Grün, leichtes Dogleg links gibt dafür etwas Reserve.",
-  "Bei 175 m Carry die rechte Grünseite anspielen statt die Fahne direkt anzugreifen – Wasser und Bunker sowie Aus rechts und hinterm Grün bestrafen jeden zu ambitionierten Schlag.",
+  "Die rechte Grünseite anspielen statt die Fahne direkt anzugreifen – Wasser und Bunker sowie Aus rechts und hinterm Grün bestrafen jeden zu ambitionierten Schlag.",
   "Den Drive links halten und beim zweiten Schlag einen Schläger mehr nehmen – Aus liegt rechts und lässt wenig Spielraum.",
   "Den Drive links halten, damit der bergauf führende zweite Schlag bequemer wird – Aus liegt rechts der Spielbahn."
  ],
