@@ -73,6 +73,7 @@ function fmtRatingList(ratings){
  }).join("");
 }
 const CLUB_MAPS={arqueros:"https://www.ariad.golf/embed/courses/los-arqueros-golf-country-club-benahavis-andalucia--df76050d-2d34-5f3f-908d-d16623fed3af/3d"};
+const CLUB_MAPS_LQ=[{combo:"San Pedro + Guadaiza",url:"https://www.ariad.golf/embed/courses/la-quinta-golf-country-club-san-pedro-guadaiza-benahavis-andalucia--1dcdb343-2556-5fbb-babd-8cc3c650ece0/3d"}];
 function renderClubInfo(){
  const c=currentCourse();
  const isLQ=c.id.indexOf("lq_")===0;
@@ -103,14 +104,24 @@ function renderClubInfo(){
   const list=fmtRatingList(c.ratings);
   ratingBox.innerHTML=list?'<div class="ratinggrid">'+list+'</div>':'<div class="shot">Für diesen Platz liegt uns noch kein Course Rating vor.</div>';
  }
- const mapUrl=CLUB_MAPS[c.id];
  const mapCard=$("clubInfoMapCard");
- if(mapUrl){
-  $("clubInfoMap").innerHTML='<iframe src="'+mapUrl+'" title="'+entry.title+' interaktive 3D-Platzkarte" loading="lazy" allow="fullscreen"></iframe>';
-  mapCard.style.display="block";
+ if(isLQ){
+  if(CLUB_MAPS_LQ.length){
+   $("clubInfoMap").innerHTML=CLUB_MAPS_LQ.map((m,i)=>'<div class="note" style="margin:'+(i===0?0:14)+'px 0 4px;">'+m.combo+'</div><iframe src="'+m.url+'" title="La Quinta '+m.combo+' interaktive 3D-Platzkarte" loading="lazy" allow="fullscreen"></iframe>').join("");
+   mapCard.style.display="block";
+  }else{
+   $("clubInfoMap").innerHTML="";
+   mapCard.style.display="none";
+  }
  }else{
-  $("clubInfoMap").innerHTML="";
-  mapCard.style.display="none";
+  const mapUrl=CLUB_MAPS[c.id];
+  if(mapUrl){
+   $("clubInfoMap").innerHTML='<iframe src="'+mapUrl+'" title="'+entry.title+' interaktive 3D-Platzkarte" loading="lazy" allow="fullscreen"></iframe>';
+   mapCard.style.display="block";
+  }else{
+   $("clubInfoMap").innerHTML="";
+   mapCard.style.display="none";
+  }
  }
 }
 $("openClubInfo").addEventListener("click",()=>{renderClubInfo();showScreen("screenClubInfo")});
