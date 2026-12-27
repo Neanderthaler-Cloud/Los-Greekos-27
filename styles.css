@@ -37,6 +37,9 @@ button.secondary:active{transform:translateY(1px);box-shadow:0 1px 4px rgba(4,14
 button:disabled{opacity:0.4;box-shadow:none;transform:none;}
 .navrow{display:flex;gap:10px;margin-top:4px;}
 .navrow button{margin-top:0;}
+.navrow.holenav button{display:flex;align-items:center;justify-content:center;gap:6px;padding:10px 13px;}
+.navrow.holenav .arrow{font-size:1.8rem;line-height:1;font-weight:700;}
+.navrow.holenav .lbl{font-size:0.72rem;text-transform:uppercase;letter-spacing:0.03em;}
 .result{margin-top:4px;}
 .result .shot{display:flex;justify-content:space-between;padding:8px 2px;border-bottom:1px dashed var(--border);font-size:0.95rem;}
 .result .shot:last-child{border-bottom:none;}

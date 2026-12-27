@@ -182,7 +182,6 @@
     <div class="card" id="bahnCard">
       <div class="card-head">
         <h2>Hoyo</h2>
-        <span class="meta mono" id="lengthBadge"></span>
         <span class="badge mono" id="holeBadge">01</span>
       </div>
       <span class="meta mono" id="metaLine">–</span>
@@ -196,14 +195,14 @@
         <button type="button" class="chip" data-pin="M">Mitte</button>
         <button type="button" class="chip" data-pin="B">Hinten</button>
       </div>
-      <span class="meta mono" id="roundMeta">Noch keine Eingabe</span>
       <div class="row">
         <div><label for="holeScore">Schläge</label><input type="number" id="holeScore" min="1"></div>
         <div><label for="holePutts">Putts</label><input type="number" id="holePutts" min="0"></div>
       </div>
-      <div class="navrow">
-        <button type="button" class="secondary" id="holePrev">‹ Loch</button>
-        <button type="button" class="secondary" id="holeNext">Loch ›</button>
+      <span class="meta mono" id="roundMeta">Noch keine Eingabe</span>
+      <div class="navrow holenav">
+        <button type="button" class="secondary" id="holePrev"><span class="arrow">‹</span><span class="lbl">Loch</span></button>
+        <button type="button" class="secondary" id="holeNext"><span class="lbl">Loch</span><span class="arrow">›</span></button>
       </div>
       <div class="navrow">
         <button type="button" class="secondary" id="resetRound">Runde zurücksetzen</button>
