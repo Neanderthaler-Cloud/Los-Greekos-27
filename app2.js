@@ -27,7 +27,7 @@ const HOLE_TACTICS_SHORT = {
   "Der Fluss rechts mit Aus kommt für den eigenen Drive nicht in Betracht – links auf rund 175 m zielen und von dort ein volles Wedge auf das kleine Grün mit Bunker vorne links spielen.",
   "Die enge Baumschneise ist bei 175 m Carry kein zusätzliches Risiko gegenüber dem normalen Spiel – großzügig anspielen und eine Fünf notfalls akzeptieren. Drei Bunker liegen kurz vorm langen, schmalen Grün.",
   "Der steile Anstieg spielt für kürzere Schläger noch deutlich länger, als die ohnehin schon „rund 300 m” vermuten lassen – den Drive links halten und beim Satz der Restdistanz großzügig rechnen. Das schnelle Grün fällt von hinten nach vorne.",
-  "Unverändert: Die Bäume verengen die Anspiellinie zum Grün. Ein Bunker liegt kurz links; das zur Abschlagrichtung angewinkelte Grün hat eine Stufe in der Mitte.",
+  "Unverändert: Die Bäume verengen die Anspiellinie zum Grün. Ein Bunker liegt kurz links – eher auf die Mitte bis rechts der Mitte zielen; das zur Abschlagrichtung angewinkelte Grün hat eine Stufe in der Mitte.",
   "Mit 175 m Carry lässt sich die Ecke bei rund 180 m fast erreichen – ruhig etwas offensiver als sonst zur Ecke zielen. Von dort bleibt nur noch ein kurzer Schlag zum Grün mit Bunker am Eingang rechts.",
   "Der Anstieg kostet zwei bis drei Schläger mehr, als die Karte zeigt – bei 175 m Carry eher vier bis fünf einplanen. Präzision auf dem breiten, von Pinien gesäumten Fairway zählt mehr als Länge.",
   "Die aggressive Linie weit rechts mit Bunkerrisiko bringt für 175 m Carry ohnehin keinen Vorteil – die sichere Ecke des Rechtsdoglegs bei rund 200 m liegt knapp außer Reichweite, also einfach die Fairwaymitte anspielen und den zweiten Schlag entsprechend länger einplanen.",
@@ -71,7 +71,7 @@ const HOLE_TACTICS_SHORT = {
   "Unverändert: Mit dem besten Schläger direkt auf die Fahne zielen; Bunker liegen 30 m kurz-links und 10 m kurz-rechts. Das Fairway ist nahe am Grün am breitesten; ein kürzerer Schlag landet dort ohnehin günstig.",
   "Unverändert: Durch die Lage des Lochs steht meist Gegenwind, die 160 m spielen also länger als gemessen – einen Schläger mehr einplanen. Der große Bunker in der Böschung verlangt, den Ball aufs Grün zu tragen.",
   "Technisch anspruchsvoll bleibt es auch mit 175 m Carry: Der Abschlag muss den Anspielschlag zum kleinen, erhöhten Grün vorbereiten; tiefer roter Rough liegt links vom Cartweg. Rechts bailen ist die sicherere Wahl.",
-  "Unverändert: Zwei Bunker liegen rechts vom Grün, flauschiger Rough drumherum erschwert Chip und Putt – ein Par gilt als gutes Ergebnis.",
+  "Unverändert: Zwei Bunker liegen rechts vom Grün, flauschiger Rough drumherum erschwert Chip und Putt – eher die linke Grünhälfte anspielen; ein Par gilt als gutes Ergebnis.",
   "Die Fairwaykuppe bei rund 250 m liegt für 175 m Carry außer Reichweite – der Drive bleibt davor liegen, was den zweiten Schlag blind macht. Die Platzmarkierung gibt die Linie vor; rechts bailen bedeutet einen gefährlichen Schlag übers Wasser.",
   "Diese Bahn ist ohnehin als Dreischläger angelegt, das Wasser begleitet den ganzen Weg. Die bevorzugte Wedge-Distanz für den dritten Schlag einteilen; die vordere Fahnenposition ist am gefährlichsten.",
   "Der Bach bei rund 280 m bleibt für 175 m Carry ohne jedes Risiko – einfach auf das sehr breite Fairway zielen. Vom Bach sind es dann rund 90 m leicht bergauf zu einem von Rough umgebenen Grün.",
@@ -129,7 +129,7 @@ const HOLE_TACTICS_SHORT = {
   "Auf die 150-Meter-Marke am linken Rand zielen und den Ball leicht nach rechts formen – das gilt unabhängig von der Schlagweite. Bei 175 m Carry bleibt dafür aber ein deutlich längerer Rest zum Grün in der linken Ecke.",
   "Unverändert: Große Bunker flankieren beide Seiten des langen, schmalen Grüns, dahinter wartet dichter Rough – das Grün möglichst mittig anspielen.",
   "Der See links begleitet die Bahn bis 20 m vors Grün – mit 175 m Carry bleibt genug Abstand dazu, trotzdem mit 3-Holz oder Eisen abschlagen und das mehrstufige Grün mit Respekt anspielen.",
-  "Vom hinteren Abschlag ist dieses Loch nur für lange Schläger in Reichweite; für 175 m Carry bleibt es ein normaler Drive plus Annäherung. Rechts wacht Wasser, links verläuft Aus; die steile Böschung links macht einen verunglückten Chip wahrscheinlich."
+  "Vom hinteren Abschlag ist dieses Loch nur für lange Schläger in Reichweite; für 175 m Carry bleibt es ein normaler Drive plus Annäherung. Rechts wacht Wasser, links verläuft Aus; daher die Grünmitte anspielen, denn die steile Böschung links macht einen verunglückten Chip wahrscheinlich."
  ],
  lq_c:[
   "Aufs weiße Haus am linken Hang zielen bleibt der richtige Plan – die Senke rund 100 m vor dem Grün liegt für 175 m Carry ohnehin meist außer Reichweite. Bunker liegen vorne; dahinter ist Aus.",
