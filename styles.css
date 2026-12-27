@@ -61,7 +61,7 @@ button:disabled{opacity:0.4;box-shadow:none;transform:none;}
 .chiprow.pinrow .chip{flex:1 1 0;padding:6px 4px;font-size:0.78rem;text-align:center;}
 .quickjump{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow-x:auto;background:var(--bg);padding:10px 0;margin:0 0 14px;border-bottom:1.5px solid var(--border);-webkit-overflow-scrolling:touch;transform:translateZ(0);-webkit-transform:translateZ(0);will-change:transform;}
 .quickjump::-webkit-scrollbar{display:none;}
-.quickjump .chip{flex:none;white-space:nowrap;}
+.quickjump .chip{flex:none;width:auto;margin-top:0;white-space:nowrap;}
 #screenCard .card{scroll-margin-top:58px;}
 .scoretable{width:100%;border-collapse:collapse;font-size:0.85rem;}
 .scoretable th, .scoretable td{padding:7px 4px;text-align:center;border-bottom:1px dashed var(--border);}
