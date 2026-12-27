@@ -124,5 +124,4 @@ function renderClubInfo(){
   }
  }
 }
-$("openClubInfo").addEventListener("click",()=>{navReturnTo="screenCard";renderClubInfo();showScreen("screenClubInfo")});
 $("clubInfoBack").addEventListener("click",()=>showScreen(navReturnTo));
