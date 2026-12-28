@@ -98,8 +98,8 @@ button:disabled{opacity:0.4;box-shadow:none;transform:none;}
 .greenhelp-btn{position:absolute;width:34px;height:34px;margin:0;padding:0;transform:translate(-50%,-50%);border:1.5px solid var(--accent);border-radius:999px;background:linear-gradient(180deg,#b7e07a,var(--accent));color:var(--accent-text);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(0,0,0,0.45),inset 0 1.5px 0 rgba(255,255,255,0.55),inset 0 -2px 0 rgba(0,0,0,0.2);}
 .greenhelp-btn svg{width:18px;height:18px;flex:none;}
 .holesketch svg{width:100%;height:auto;display:block;border-radius:12px;box-shadow:inset 0 0 0 1.5px rgba(0,0,0,0.4),inset 0 2px 5px rgba(0,0,0,0.4),inset 0 -1px 2px rgba(255,255,255,0.08);}
-.ovrow{display:grid;grid-template-columns:18px minmax(40px,110px) 27px minmax(36px,1fr) 52px 26px 26px 20px;align-items:stretch;column-gap:0;padding:0;}
-.ovrow.has-si{grid-template-columns:18px minmax(40px,110px) 27px 19px minmax(36px,1fr) 52px 26px 26px 20px;}
+.ovrow{display:grid;grid-template-columns:18px minmax(38px,70px) 27px minmax(36px,1fr) 52px 26px 26px 20px;align-items:stretch;column-gap:0;padding:0;}
+.ovrow.has-si{grid-template-columns:18px minmax(38px,70px) 27px 19px minmax(36px,1fr) 52px 26px 26px 20px;}
 .ovrow>div{display:flex;align-items:center;justify-content:center;border-right:1px solid var(--border);border-bottom:1px solid var(--border);padding:8px 3px;min-width:0;}
 .ovrow:first-child>div{border-top:1px solid var(--border);}
 .ovrow>div:first-child{border-left:1px solid var(--border);}
@@ -178,7 +178,7 @@ button:disabled{opacity:0.4;box-shadow:none;transform:none;}
 #screenOverview .ovheader,#screenOverview .card{--panel:#ffffff;--field:#f4f5f7;--text:#16233a;--muted:#5c6b82;--border:#d9dde2;--accent:#1c3a5e;--accent-text:#ffffff;}
 #screenOverview .ovheader{box-shadow:0 3px 10px rgba(20,30,45,0.1);}
 #screenOverview .ovheader .ovh-name{color:var(--text);}
-#screenOverview .card{box-shadow:0 3px 12px rgba(20,30,45,0.1);padding:0;overflow:hidden;}
+#screenOverview .card{box-shadow:0 3px 12px rgba(20,30,45,0.1);padding:16px;overflow:hidden;}
 #screenOverview .ovrow.head>div{background:#eef1f5;color:#46536a;}
 #screenOverview .ovrow.total>div,#screenOverview .ovrow.subtotal>div{background:#f7f8fa;}
 #screenOverview .ovrow .ovlen{background:#fdf1ba;}
