@@ -174,3 +174,17 @@ button:disabled{opacity:0.4;box-shadow:none;transform:none;}
 #mapContent iframe{width:100%;height:calc(100vh - 130px);display:block;border:0;border-radius:var(--r-md);margin-bottom:14px;}
 #mapContent iframe:last-child{margin-bottom:0;}
 #mapContent .note{color:#f7f5ea;}
+
+/* Scorecard-Uebersicht: heller Karo-Look wie klassische Scorekarten-Apps, nur fuer die Kopf-Karte und die Tabelle (Topbar/Button bleiben im App-Design) */
+#screenOverview .ovheader,#screenOverview .card{--panel:#ffffff;--field:#f4f5f7;--text:#16233a;--muted:#5c6b82;--border:#d9dde2;--accent:#1c3a5e;--accent-text:#ffffff;}
+#screenOverview .ovheader{box-shadow:0 3px 10px rgba(20,30,45,0.1);}
+#screenOverview .ovheader .ovh-name{color:var(--text);}
+#screenOverview .card{box-shadow:0 3px 12px rgba(20,30,45,0.1);padding:0;overflow:hidden;}
+#screenOverview .ovrow{border-bottom:1px solid var(--border);padding:9px 2px;}
+#screenOverview .ovrow.head{background:#eef1f5;color:#46536a;padding:10px 2px;}
+#screenOverview .ovrow.total,#screenOverview .ovrow.subtotal{border-top:1.5px solid var(--border);background:#f7f8fa;}
+#screenOverview .ovrow>div{border-right-color:var(--border);}
+#screenOverview .ovrow .ovlen{background:#fdf1ba;align-self:stretch;display:flex;align-items:center;margin:-9px 0;padding:9px 3px 9px 0;}
+#screenOverview .ovrow.head .ovlen{margin:-10px 0;padding:10px 3px 10px 0;}
+#screenOverview .ovcircle.sc-empty{border-color:var(--border);color:var(--muted);}
+#screenOverview .ovcircle.sc-par{background:var(--field);border-color:var(--border);color:var(--text);}
