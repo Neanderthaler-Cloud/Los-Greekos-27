@@ -383,9 +383,29 @@
       <h2>Menü</h2>
       <button type="button" class="secondary" id="menuPlatzinfo">Platzinformationen</button>
       <button type="button" class="secondary" id="menuScorecard">Scorecard</button>
+      <button type="button" class="secondary" id="menuAuswertung">Turnierauswertung</button>
       <button type="button" class="secondary" id="menuSpieler">Spielerinformationen</button>
       <button type="button" class="secondary" id="menuEinstellungen">Einstellungen</button>
       <button type="button" class="secondary sheet-close" id="menuClose">Schließen</button>
+    </div>
+  </div>
+
+  <div class="screen" id="screenAuswertung">
+    <div class="topbar">
+      <button type="button" class="navbtn" id="auswertungBack" aria-label="Zurück"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <h1>Turnierauswertung</h1>
+    </div>
+    <div class="card">
+      <h2>Ergebnisse einfügen</h2>
+      <label for="auswertungInput">Alle per „Runde teilen / kopieren“ erzeugten Texte hier nacheinander einfügen (z. B. aus WhatsApp kopiert)</label>
+      <textarea id="auswertungInput" placeholder="Hier die kopierten Rundentexte aller Spieler einfügen …"></textarea>
+      <button type="button" id="auswertungRun">Auswerten</button>
+      <div class="note">Erkannt werden die Textblöcke aus „Runde teilen / kopieren“ (mit den Zeilen „Loch:“ und „Erg.:“). Gewertet wird nach Bruttoschlägen; bei Gleichstand entscheidet das Loch mit dem niedrigsten Stroke Index zuerst (Stechen über die Karte).</div>
+    </div>
+    <div class="card">
+      <h2>Rangliste</h2>
+      <div id="auswertungResult" class="result"><div class="note">Noch keine Auswertung – oben Ergebnisse einfügen und „Auswerten“ tippen.</div></div>
+      <button type="button" class="secondary" id="auswertungShare">Rangliste teilen / kopieren</button>
     </div>
   </div>
 
