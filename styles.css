@@ -41,6 +41,7 @@ button:disabled{opacity:0.4;box-shadow:none;transform:none;}
 .navrow button{margin-top:0;}
 .hoyo-head h2{font-size:1.7rem;}
 .hoyo-head .badge{font-size:2.3rem;min-width:66px;padding:8px 12px;}
+.backtop-btn ~ .card-head.hoyo-head{padding-right:42px;}
 .holestepper{display:flex;align-items:center;justify-content:space-between;margin-top:14px;}
 .holearrow{width:64px;height:64px;}
 .holearrow svg{width:30px;height:30px;}
