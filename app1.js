@@ -1,4 +1,5 @@
 
+const KNOWN_PLAYERS=["Carsten","Christoph","Martin","Markus","Georgios","Adi"];
 const TEE_LABELS = {W:"Weiß", G:"Gelb", B:"Blau", R:"Rot"};
 const TEE_ORDER = ["W","G","B","R"];
 const COURSES = [
