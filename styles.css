@@ -105,7 +105,7 @@ button:disabled{opacity:0.4;box-shadow:none;transform:none;}
 .ovrow.total{font-weight:700;border-top:1.5px solid var(--border);border-bottom:none;padding-top:12px;margin-top:2px;}
 .ovrow.subtotal{font-weight:600;color:var(--muted);border-top:1px dashed var(--border);padding-top:9px;margin-top:1px;}
 .ovrow .ovhole{width:20px;flex:none;color:var(--accent);font-weight:700;font-size:0.85rem;text-align:right;}
-.ovrow .ovpar{width:28px;flex:none;color:var(--muted);font-size:0.78rem;}
+.ovrow .ovpar{width:28px;flex:none;color:var(--muted);font-size:0.78rem;text-align:center;}
 .ovrow .ovlen{width:44px;flex:none;color:var(--muted);font-size:0.72rem;text-align:left;white-space:nowrap;}
 .ovrow .ovmain{flex:1;display:flex;align-items:center;gap:8px;min-width:0;}
 .ovcircle{width:30px;height:30px;flex:none;border-radius:999px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.85rem;font-family:"IBM Plex Mono",monospace;border:1.5px solid var(--border);background:var(--field);color:var(--text);}
@@ -115,12 +115,12 @@ button:disabled{opacity:0.4;box-shadow:none;transform:none;}
 .ovcircle.sc-bogey{background:#754d1a;border-color:#754d1a;color:#fff;}
 .ovcircle.sc-double{background:#8c3434;border-color:#8c3434;color:#fff;}
 .ovcircle.sc-empty{background:transparent;border-style:dashed;color:var(--muted);}
-.ovdots{display:flex;gap:2px;min-width:14px;}
-.ovdots span{width:4px;height:4px;border-radius:999px;background:var(--accent);display:block;}
+.ovdots{display:flex;align-items:center;gap:2px;min-width:14px;}
+.ovdots span{width:2px;height:9px;border-radius:1px;background:var(--accent);display:block;}
 .ovputts{width:42px;flex:none;color:var(--muted);font-size:0.78rem;text-align:right;}
 .ovrow .ovsi{width:22px;flex:none;color:var(--muted);font-size:0.68rem;text-align:center;}
 .ovrow .ovlady{width:20px;flex:none;color:var(--accent);font-weight:700;font-size:0.78rem;text-align:center;}
-.ovrow .ovlost{width:38px;flex:none;color:var(--muted);font-size:0.78rem;text-align:center;}
+.ovrow .ovlost{width:38px;flex:none;color:var(--muted);font-size:0.78rem;text-align:center;margin-left:-6px;}
 .ovrow .ovnet{width:30px;flex:none;color:var(--text);font-weight:600;font-size:0.8rem;text-align:right;}
 .ovheader{background:linear-gradient(180deg,rgba(255,255,255,0.07),rgba(255,255,255,0) 45%),var(--panel);border:1.5px solid var(--border);border-radius:var(--r-md);padding:12px 14px;margin:0 0 14px;box-shadow:0 6px 14px rgba(4,14,3,0.4),inset 0 1.5px 0 rgba(255,255,255,0.1),inset 0 -2px 0 rgba(0,0,0,0.25);}
 .ovheader .ovh-name{font-family:"Fraunces","IBM Plex Sans Condensed",serif;font-weight:600;font-size:1.05rem;color:var(--text);margin:0 0 3px;}
