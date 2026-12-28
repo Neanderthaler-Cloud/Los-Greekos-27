@@ -80,6 +80,8 @@ button:disabled{opacity:0.4;box-shadow:none;transform:none;}
 .scoretable th{color:var(--accent);font-weight:700;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.03em;}
 .scoretable td:first-child, .scoretable th:first-child{text-align:left;}
 .scoretable tr.total td{font-weight:700;border-top:1.5px solid var(--border);border-bottom:none;padding-top:10px;}
+.decision-row{display:block;}
+@media (min-width:860px){.wrap{max-width:920px;}.decision-row{display:flex;gap:18px;align-items:flex-start;}.decision-row .card{flex:1;min-width:0;}}
 .holesketch-wrap{position:relative;}
 .holesketch{margin-top:6px;padding:14px;border-radius:20px;background:radial-gradient(145% 145% at 24% 16%,#f1e0ad 0%,#cbab6c 14%,#9c7f4c 32%,#6b5531 54%,#3c2f17 78%,#17120a 100%);box-shadow:0 13px 28px rgba(0,0,0,0.68),inset 0 4px 5px rgba(255,255,255,0.4),inset 0 -6px 9px rgba(0,0,0,0.78),inset 5px 0 6px rgba(255,255,255,0.22),inset -5px 0 8px rgba(0,0,0,0.58);}
 .greenhelp-btn{position:absolute;width:34px;height:34px;margin:0;padding:0;transform:translate(-50%,-50%);border:1.5px solid var(--accent);border-radius:999px;background:linear-gradient(180deg,#b7e07a,var(--accent));color:var(--accent-text);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(0,0,0,0.45),inset 0 1.5px 0 rgba(255,255,255,0.55),inset 0 -2px 0 rgba(0,0,0,0.2);}
