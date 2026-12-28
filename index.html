@@ -242,6 +242,10 @@
         <div><label for="holeScore">Schläge</label><input type="number" id="holeScore" min="1"></div>
         <div><label for="holePutts">Putts</label><input type="number" id="holePutts" min="0"></div>
       </div>
+      <div class="row">
+        <div><label for="holeLost">Verlorene Bälle (Aus/Wasser)</label><input type="number" id="holeLost" min="0"></div>
+        <div><label>Sonderregel</label><button type="button" class="chip" id="holeLady">Damen-Abschlag gespielt</button></div>
+      </div>
       <span class="meta mono" id="roundMeta">Noch keine Eingabe</span>
       <div class="holestepper">
         <button type="button" class="navbtn holearrow" id="holePrev" aria-label="Vorheriges Loch"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -298,7 +302,7 @@
     <div class="ovlegend" id="overviewLegend"></div>
     <div class="note" id="overviewHcpNote"></div>
     <button type="button" class="secondary" id="shareOverview">Runde teilen / kopieren</button>
-    <div class="hint">Zeigt alle Bahnen des gewählten Platzes mit Länge, Par und – soweit eingetragen – Schlägen, Differenz zu Par und Putts. Tippe auf eine Bahn, um Schläge oder Putts nachträglich zu korrigieren. Punkte/Kreise zeigen die Differenz zu Par, kleine Punkte die Vorgabenstriche je Bahn (sofern Course Rating, Slope und Vorgabe-Rang für den Platz/Abschlag hinterlegt sind). Nicht gespielte Bahnen bleiben leer.</div>
+    <div class="hint">Zeigt alle Bahnen des gewählten Platzes mit Länge, Par und – soweit eingetragen – Schlägen, Differenz zu Par und Putts. Tippe auf eine Bahn, um Schläge oder Putts nachträglich zu korrigieren. Punkte/Kreise zeigen die Differenz zu Par, kleine Punkte die Vorgabenstriche je Bahn (sofern Course Rating, Slope und Vorgabe-Rang für den Platz/Abschlag hinterlegt sind). Die Spalte „♀" markiert einen gespielten Damen-Abschlag, „Verl." die Anzahl auf dieser Bahn verlorener Bälle (Aus/Wasser) – beides wird pro Bahn erfasst und nicht aufsummiert. Nicht gespielte Bahnen bleiben leer.</div>
   </div>
 
   <div class="sheet-overlay" id="sheetOverlay">
@@ -314,6 +318,16 @@
         <div>
           <label for="sheetPutts">Putts</label>
           <input type="number" id="sheetPutts" min="0">
+        </div>
+      </div>
+      <div class="sheet-editrow">
+        <div>
+          <label for="sheetLost">Verlorene Bälle (Aus/Wasser)</label>
+          <input type="number" id="sheetLost" min="0">
+        </div>
+        <div>
+          <label>Sonderregel</label>
+          <button type="button" class="chip" id="sheetLady">Damen-Abschlag gespielt</button>
         </div>
       </div>
       <button type="button" class="secondary sheet-close" id="sheetClose">Fertig</button>
