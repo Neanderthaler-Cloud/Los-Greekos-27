@@ -410,15 +410,25 @@
     </div>
     <div class="card">
       <h2>Ergebnisse einfügen</h2>
-      <label for="auswertungInput">Alle per „Runde teilen / kopieren“ erzeugten Texte hier nacheinander einfügen (z. B. aus WhatsApp kopiert)</label>
-      <textarea id="auswertungInput" placeholder="Hier die kopierten Rundentexte aller Spieler einfügen …"></textarea>
-      <button type="button" id="auswertungRun">Auswerten</button>
-      <div class="note">Erkannt werden die Textblöcke aus „Runde teilen / kopieren“ (mit den Zeilen „Loch:“ und „Erg.:“). Gewertet wird nach Bruttoschlägen; bei Gleichstand entscheidet das Loch mit dem niedrigsten Stroke Index zuerst (Stechen über die Karte).</div>
+      <label for="auswertungInput">Pro Platz einmal: alle per „Runde teilen / kopieren“ erzeugten Texte der Gruppe hier einfügen (z. B. aus der WhatsApp-Gruppe kopiert)</label>
+      <textarea id="auswertungInput" placeholder="Hier die kopierten Rundentexte aller Spieler für diesen Platz einfügen …"></textarea>
+      <button type="button" id="auswertungRun">Auswerten &amp; speichern</button>
+      <div class="note">Erkannt werden die Textblöcke aus „Runde teilen / kopieren“ (mit den Zeilen „Loch:“ und „Erg.:“). Gewertet wird nach Bruttoschlägen; bei Gleichstand entscheidet das Loch mit dem niedrigsten Stroke Index zuerst (Stechen über die Karte). Nach dem Auswerten wird die Runde für den erkannten Platz gespeichert – du musst sie danach nicht erneut einfügen, und kannst direkt den nächsten Platz einfügen.</div>
     </div>
     <div class="card">
-      <h2>Rangliste</h2>
+      <h2>Gespielte Runden</h2>
+      <div class="chiprow" id="auswertungCourseChips" style="display:none;"></div>
       <div id="auswertungResult" class="result"><div class="note">Noch keine Auswertung – oben Ergebnisse einfügen und „Auswerten“ tippen.</div></div>
-      <button type="button" class="secondary" id="auswertungShare">Rangliste teilen / kopieren</button>
+      <div class="navrow">
+        <button type="button" class="secondary" id="auswertungShare">Rangliste teilen / kopieren</button>
+        <button type="button" class="secondary" id="auswertungReset" style="display:none;">Platz zurücksetzen</button>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Gesamtwertung</h2>
+      <div class="note" style="margin-bottom:8px;">Summe der Bruttoschläge über alle gespeicherten Plätze, je Spieler (Name muss in den Texten gleich geschrieben sein).</div>
+      <div id="auswertungOverall" class="result"><div class="note">Noch keine vollständigen Runden gespeichert.</div></div>
+      <button type="button" class="secondary" id="auswertungOverallShare">Gesamtwertung teilen / kopieren</button>
     </div>
   </div>
 
