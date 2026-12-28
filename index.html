@@ -33,8 +33,12 @@
       <h2>Willkommen</h2>
       <label for="obName">Spielername</label>
       <select id="obName"></select>
-      <label for="obHcp">Handicap-Index</label>
-      <input type="number" id="obHcp" step="0.1" placeholder="z. B. 18.4">
+      <label for="obHcpInt">Handicap-Index</label>
+      <div class="row hcprow">
+        <select id="obHcpInt"></select>
+        <span class="hcpsep">,</span>
+        <select id="obHcpDec"></select>
+      </div>
       <div class="note">Der Handicap-Index wird für Stableford-/Nettoscore-Anzeigen in der Übersicht verwendet, sobald für einen Platz Course Rating, Slope und Vorgabe-Rang hinterlegt sind. Ein negativer Wert steht für ein Plus-Handicap und ist gültig. Beides lässt sich später jederzeit in den Einstellungen ändern.</div>
     </div>
     <button type="button" id="obSave">Los geht's</button>
@@ -156,8 +160,12 @@
       <h2>Spielerprofil bearbeiten</h2>
       <label for="playerName">Spielername</label>
       <select id="playerName"></select>
-      <label for="playerHcp">Handicap-Index</label>
-      <input type="number" id="playerHcp" step="0.1" placeholder="z. B. 18.4">
+      <label for="playerHcpInt">Handicap-Index</label>
+      <div class="row hcprow">
+        <select id="playerHcpInt"></select>
+        <span class="hcpsep">,</span>
+        <select id="playerHcpDec"></select>
+      </div>
       <div class="note">Wird für die Stableford-/Nettoscore-Berechnung in der Übersicht genutzt, sofern für den gewählten Platz und Abschlag Course Rating, Slope und Vorgabe-Rang hinterlegt sind. Ein negativer Wert steht für ein Plus-Handicap und ist gültig. Wird das Feld geleert, fragt die App vor dem Speichern noch einmal nach.</div>
     </div>
   </div>
