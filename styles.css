@@ -6,7 +6,7 @@ html,body{height:100%;touch-action:manipulation;}
 body{margin:0;background:var(--bg);color:var(--text);font-family:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10;}
 .mono{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
-input[type="number"]{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums;}
+input[type="number"],input[inputmode="numeric"]{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums;}
 .wrap{max-width:560px;margin:0 auto;padding:20px 16px 48px;}
 .screen{display:none;}
 .screen.active{display:block;}

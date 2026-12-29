@@ -247,11 +247,11 @@
         <span class="badge mono" id="scoreHoleBadge">01</span>
       </div>
       <div class="row">
-        <div><label for="holeScore">Schläge</label><input type="number" id="holeScore" min="1"></div>
-        <div><label for="holePutts">Putts</label><input type="number" id="holePutts" min="0"></div>
+        <div><label for="holeScore">Schläge</label><input type="text" inputmode="numeric" pattern="[0-9]*" id="holeScore"></div>
+        <div><label for="holePutts">Putts</label><input type="text" inputmode="numeric" pattern="[0-9]*" id="holePutts"></div>
       </div>
       <div class="row">
-        <div><label for="holeLost">Verlorene Bälle</label><input type="number" id="holeLost" min="0"></div>
+        <div><label for="holeLost">Verlorene Bälle</label><input type="text" inputmode="numeric" pattern="[0-9]*" id="holeLost"></div>
         <div><label>Sonderregel</label><button type="button" class="chip lady-toggle" id="holeLady">Lady</button></div>
       </div>
       <div class="holestepper">
@@ -327,17 +327,17 @@
       <div class="sheet-editrow">
         <div>
           <label for="sheetScore">Schläge</label>
-          <input type="number" id="sheetScore" min="1">
+          <input type="text" inputmode="numeric" pattern="[0-9]*" id="sheetScore">
         </div>
         <div>
           <label for="sheetPutts">Putts</label>
-          <input type="number" id="sheetPutts" min="0">
+          <input type="text" inputmode="numeric" pattern="[0-9]*" id="sheetPutts">
         </div>
       </div>
       <div class="sheet-editrow">
         <div>
           <label for="sheetLost">Verlorene Bälle</label>
-          <input type="number" id="sheetLost" min="0">
+          <input type="text" inputmode="numeric" pattern="[0-9]*" id="sheetLost">
         </div>
         <div>
           <label>Sonderregel</label>
