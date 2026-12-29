@@ -36,7 +36,7 @@ const CLUB_INFO={
 const CLUB_INFO_LQ={title:"La Quinta Golf & Country Club",
  text:"La Quinta Golf & Country Club in Benahavís besteht aus drei neun Loch umfassenden Schleifen – San Pedro, Ronda und Guadaiza –, entworfen von Antonio García Garrido und Ryder-Cup-Sieger Manuel Piñero. Die Anlage liegt oberhalb des Golf Valley von Marbella und verlangt auf welligem Gelände Treffsicherheit und Kondition. 2011 war sie Schauplatz des Spanish Open der Ladies European Tour, 2018 des Saisonfinales der Tour. Zur Bewässerung von Fairways und Grüns nutzt La Quinta ausschließlich aufbereitetes Wasser.",
  photo:{src:"club-laquinta.jpg",alt:"Palmen und Teich auf der Anlage von La Quinta",credit:"Eigenes Foto"},
- website:"https://www.laquintagolf.com",email:"reservas@laquintagolf.com"};
+ website:"https://www.marriott.com/en-us/hotels/agpwi-the-westin-la-quinta-golf-resort-and-spa-benahavis-marbella/golf",email:"reservations@westinlaquinta.com"};
 function buildClubScene(t){
  const W=320,H=220;
  const id="g"+Math.random().toString(36).slice(2,8);
@@ -104,7 +104,7 @@ function renderClubInfo(){
  }
  const contactCard=$("clubInfoContactCard");
  if(entry.website||entry.email){
-  const siteLabel=entry.website?entry.website.replace(/^https?:\/\//,"").replace(/\/$/,""):"";
+  const siteLabel=entry.website?entry.website.replace(/^https?:\/\//,"").split("/")[0]:"";
   $("clubInfoContact").innerHTML=
    (entry.website?'<div class="contactrow"><span class="contactlabel">Internet</span><a href="'+entry.website+'" target="_blank" rel="noopener">'+siteLabel+'</a></div>':"")+
    (entry.email?'<div class="contactrow"><span class="contactlabel">E-Mail</span><a href="mailto:'+entry.email+'">'+entry.email+'</a></div>':"");
