@@ -31,12 +31,13 @@ input[type="number"]{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Men
 label{display:block;font-size:0.82rem;color:var(--muted);margin:8px 0 4px;}
 select,input,textarea{width:100%;padding:11px 13px;border-radius:var(--r-sm);border:1.5px solid var(--border);background:var(--field);color:var(--text);font-size:1rem;box-shadow:inset 0 3px 6px rgba(0,0,0,0.4),inset 0 -1px 0 rgba(255,255,255,0.05),inset 2px 0 3px rgba(0,0,0,0.15),inset -2px 0 3px rgba(0,0,0,0.1);}
 textarea{font-family:inherit;min-height:170px;resize:vertical;}
-.rankrow{display:grid;grid-template-columns:34px 1fr 80px;align-items:baseline;gap:8px;padding:8px 2px;border-bottom:1px dashed var(--border);}
+.rankrow{display:grid;grid-template-columns:34px 1fr 80px;align-items:baseline;gap:8px;padding:8px 2px;border-bottom:1px dashed var(--border);font-size:0.88rem;}
 .rankrow:last-child{border-bottom:none;}
 .rankrow.rankhead{font-size:0.72rem;text-transform:uppercase;letter-spacing:0.04em;color:var(--muted);border-bottom:1.5px solid var(--border);padding-bottom:6px;}
 .rankpos{font-weight:700;color:var(--accent);}
 .rankname{font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 .ranktotal{font-weight:700;font-family:"IBM Plex Mono",monospace;white-space:nowrap;text-align:right;}
+.rankrow.rankhead .ranktotal{text-align:left;}
 .ranknote{margin:-4px 0 6px;padding-left:42px;}
 .rankwarn{color:var(--muted);font-weight:400;font-size:0.85em;}
 .rankrow.has-extra{grid-template-columns:34px 1fr 80px 42px 42px;}
