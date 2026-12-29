@@ -10,26 +10,33 @@ function renderOverview(){const c=currentCourse();const tee=teeHomeSel.value;con
 const CLUB_INFO={
  santana:{title:"Santana Golf",
   text:"Santana Golf liegt im Valle del Golf de Mijas, eingebettet zwischen den Flüssen Ojén und La Pasada auf dem Gelände einer ehemaligen Avocadofarm. Cabell B. Robinson zeichnete für den Entwurf verantwortlich, der Platz eröffnete 2004. Auf Par 72 verläuft die Runde über rund 6,2 Kilometer durch gut 55 Hektar parkartiges Gelände. Alter Baumbestand und ein Bach, der die Anlage durchzieht, sorgen für ein Gefühl völliger Abgeschiedenheit von der Küste.",
-  photo:{src:"club-santana.jpg",alt:"Knorriger Korkeichenbaum über einem Bunker in Santana, Spieler beim Abschlag",credit:"Eigenes Foto"}},
+  photo:{src:"club-santana.jpg",alt:"Knorriger Korkeichenbaum über einem Bunker in Santana, Spieler beim Abschlag",credit:"Eigenes Foto"},
+  website:"https://www.santanagolf.com",email:"greenfees@santanagolf.com"},
  cabopino:{title:"Cabopino Golf",
   text:"Cabopino Golf liegt am östlichen Rand von Marbella, direkt gegenüber dem Yachthafen von Cabopino. Der spanische Architekt Juan Ligués entwarf den Platz, der im April 2001 eröffnete, und bewahrte dabei hunderte alte Pinien. Auf Par 71 wechseln sich drei Par-3-, dreizehn Par-4- und zwei Par-5-Löcher ab. Von mehreren Stellen reicht der Blick über das Mittelmeer bis zu den Bergen im Hintergrund.",
-  photo:{src:"club-cabopino.jpg",alt:"Grün am Wasser in Cabopino, Blick auf Mittelmeer und Berge",credit:"Eigenes Foto"}},
+  photo:{src:"club-cabopino.jpg",alt:"Grün am Wasser in Cabopino, Blick auf Mittelmeer und Berge",credit:"Eigenes Foto"},
+  website:"https://www.cabopinogolfmarbella.com",email:"reservas@cabopinogolfmarbella.com"},
  santamaria:{title:"Santa María Golf & Country Club",
   text:"Santa María Golf liegt nahe dem Hotel Don Carlos zwischen Málaga und Marbella, mitten in einem Pinien- und Korkeichenwald. Ende der 1980er-Jahre trieb eine Gruppe um den Ingenieur Colin Mosely den Bau der Anlage voran, der zweite Neun eröffnete im November 1996. Der Platz gilt als einer der schönsten und traditionsreichsten an der Costa del Sol, weitgehend unverbaut und sehr naturnah. Dichter Baumbestand säumt fast jedes Loch und sorgt für ein ruhiges, fast waldiges Spielgefühl.",
-  photo:{src:"club-santamaria.jpg",alt:"Clubhaus von Santa María am See mit Springbrunnen",credit:"Eigenes Foto"}},
+  photo:{src:"club-santamaria.jpg",alt:"Clubhaus von Santa María am See mit Springbrunnen",credit:"Eigenes Foto"},
+  website:"https://www.santamariagolfclub.com",email:"caddymaster@santamariagolfclub.com"},
  higueron:{title:"Higuerón Golf",
   text:"Higuerón Golf in Marbella ging 1994 als Marbella Golf Country Club an den Start, entworfen von Robert Trent Jones Sr. Higuerón Developments hat die Anlage inzwischen übernommen und baut sie zum Higuerón Marbella Golf Resort mit Waldorf-Astoria-Anbindung um. Der Umbau des Platzes liegt in den Händen von Robert Trent Jones Jr., der Charakter bleibt ein Par-72-Layout mit welligem Gelände. Schnelle Grüns, gut platzierte Bunker und mehrere wasserumspielte Löcher prägen die Runde.",
-  photo:{src:"club-higueron.jpg",alt:"Clubhaus und Grün von Higuerón Golf mit Palmen",credit:"Eigenes Foto"}},
+  photo:{src:"club-higueron.jpg",alt:"Clubhaus und Grün von Higuerón Golf mit Palmen",credit:"Eigenes Foto"},
+  website:"https://www.higueronmarbellagolfresort.com",email:"info@higueronmarbellagolfresort.com"},
  arqueros:{title:"Los Arqueros Golf",
   text:"Los Arqueros in Benahavís war 1991 der erste Golfplatz, den Seve Ballesteros an der Costa del Sol entwarf. Der anspruchsvolle Par-71-Platz liegt im Bergland an der Straße von San Pedro nach Ronda, von der aus sich die gesamte Anlage am besten überblicken lässt. Enge Fairways und die topografische Lage verlangen eher nach Präzision als nach reiner Länge. Das Tal um den Platz bleibt dabei spürbar naturbelassen.",
-  photo:{src:"club-arqueros.jpg",alt:"Putting Green und Clubhaus von Los Arqueros Golf",credit:"Eigenes Foto"}},
+  photo:{src:"club-arqueros.jpg",alt:"Putting Green und Clubhaus von Los Arqueros Golf",credit:"Eigenes Foto"},
+  website:"https://www.losarquerosgolf.com",email:"reservas@losarquerosgolf.com"},
  flamingos:{title:"Los Flamingos Golf",
   text:"Los Flamingos Golf gehört zum Villa-Padierna-Resort in Benahavís und wurde 2001 von Antonio García Garrido entworfen. Auf gut 5.700 Metern und Par 71 verbindet der Platz toskanisch anmutende Landschaftsgestaltung mit Zypressen, Olivenbäumen und Pinien vor Bergen und Mittelmeer. Zwischen 2002 und 2004 war er Schauplatz der European Senior Tour, 2010 der Ladies European Tour. Die bewusst moderate Länge macht ihn zu einem Platz, bei dem Platzierung wichtiger ist als Schlagweite.",
-  photo:{src:"club-flamingos.jpg",alt:"Luftbild von Los Flamingos mit dem Villa-Padierna-Hotel und Zypressenreihen",credit:"Eigenes Foto"}}
+  photo:{src:"club-flamingos.jpg",alt:"Luftbild von Los Flamingos mit dem Villa-Padierna-Hotel und Zypressenreihen",credit:"Eigenes Foto"},
+  website:"https://www.villapadierna.es/en/flamingos",email:"welcome@villapadiernagolfclub.es"}
 };
 const CLUB_INFO_LQ={title:"La Quinta Golf & Country Club",
  text:"La Quinta Golf & Country Club in Benahavís besteht aus drei neun Loch umfassenden Schleifen – San Pedro, Ronda und Guadaiza –, entworfen von Antonio García Garrido und Ryder-Cup-Sieger Manuel Piñero. Die Anlage liegt oberhalb des Golf Valley von Marbella und verlangt auf welligem Gelände Treffsicherheit und Kondition. 2011 war sie Schauplatz des Spanish Open der Ladies European Tour, 2018 des Saisonfinales der Tour. Zur Bewässerung von Fairways und Grüns nutzt La Quinta ausschließlich aufbereitetes Wasser.",
- photo:{src:"club-laquinta.jpg",alt:"Palmen und Teich auf der Anlage von La Quinta",credit:"Eigenes Foto"}};
+ photo:{src:"club-laquinta.jpg",alt:"Palmen und Teich auf der Anlage von La Quinta",credit:"Eigenes Foto"},
+ website:"https://www.laquintagolf.com",email:"reservas@laquintagolf.com"};
 function buildClubScene(t){
  const W=320,H=220;
  const id="g"+Math.random().toString(36).slice(2,8);
@@ -94,6 +101,17 @@ function renderClubInfo(){
    (entry.photo.credit?'<div class="credit">'+entry.photo.credit+'</div>':"");
  }else{
   art.innerHTML=buildClubScene(entry.theme);
+ }
+ const contactCard=$("clubInfoContactCard");
+ if(entry.website||entry.email){
+  const siteLabel=entry.website?entry.website.replace(/^https?:\/\//,"").replace(/\/$/,""):"";
+  $("clubInfoContact").innerHTML=
+   (entry.website?'<div class="contactrow"><span class="contactlabel">Internet</span><a href="'+entry.website+'" target="_blank" rel="noopener">'+siteLabel+'</a></div>':"")+
+   (entry.email?'<div class="contactrow"><span class="contactlabel">E-Mail</span><a href="mailto:'+entry.email+'">'+entry.email+'</a></div>':"");
+  contactCard.style.display="block";
+ }else{
+  $("clubInfoContact").innerHTML="";
+  contactCard.style.display="none";
  }
  const ratingBox=$("clubInfoRating");
  if(isLQ){
