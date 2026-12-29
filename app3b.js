@@ -33,6 +33,17 @@ const CLUB_INFO={
   photo:{src:"club-flamingos.jpg",alt:"Luftbild von Los Flamingos mit dem Villa-Padierna-Hotel und Zypressenreihen",credit:"Eigenes Foto"},
   website:"https://www.villapadierna.es/en/flamingos",email:"welcome@villapadiernagolfclub.es"}
 };
+const LQ_COMBOS={
+ AB:{label:"San Pedro + Ronda",par:70,
+  ratings:{W:{cr:69.8,slope:127},G:{cr:68.4,slope:121},B:{cr:66.8,slope:113},R:{cr:65.2,slope:109}},
+  source:"RFEG, bestätigt durch Hole19"},
+ AC:{label:"San Pedro + Guadaiza",par:71,
+  ratings:{W:{cr:72.0,slope:130},G:{cr:70.4,slope:128},B:{cr:68.4,slope:121},R:{cr:66.5,slope:113}},
+  source:"RFEG, bestätigt durch golfcore.org"},
+ BC:{label:"Ronda + Guadaiza",par:71,
+  ratings:{W:{cr:71.2,slope:130},G:{cr:69.6,slope:124},B:{cr:67.4,slope:120},R:{cr:65.5,slope:112}},
+  source:"RFEG, noch ohne unabhängige Gegenprüfung"}
+};
 const CLUB_INFO_LQ={title:"La Quinta Golf & Country Club",
  text:"La Quinta Golf & Country Club in Benahavís besteht aus drei neun Loch umfassenden Schleifen – San Pedro, Ronda und Guadaiza –, entworfen von Antonio García Garrido und Ryder-Cup-Sieger Manuel Piñero. Die Anlage liegt oberhalb des Golf Valley von Marbella und verlangt auf welligem Gelände Treffsicherheit und Kondition. 2011 war sie Schauplatz des Spanish Open der Ladies European Tour, 2018 des Saisonfinales der Tour. Zur Bewässerung von Fairways und Grüns nutzt La Quinta ausschließlich aufbereitetes Wasser.",
  photo:{src:"club-laquinta.jpg",alt:"Palmen und Teich auf der Anlage von La Quinta",credit:"Eigenes Foto"},
@@ -115,13 +126,14 @@ function renderClubInfo(){
  }
  const ratingBox=$("clubInfoRating");
  if(isLQ){
-  const parts=["lq_a","lq_b","lq_c"].map(id=>COURSES.find(x=>x.id===id));
-  const any=parts.some(p=>p&&fmtRatingList(p.ratings));
-  if(any){
-   ratingBox.innerHTML=parts.map(p=>{
-    const list=fmtRatingList(p.ratings);
-    return list?'<div class="note" style="margin:6px 0 2px;">'+p.name+'</div><div class="ratinggrid">'+list+'</div>':"";
-   }).join("");
+  const combos=["AB","AC","BC"].map(k=>LQ_COMBOS[k]).filter(Boolean);
+  if(combos.length){
+   ratingBox.innerHTML='<div class="note" style="margin:0 0 6px;">Course Rating gilt je 18-Loch-Kombination, nicht pro Neun-Loch-Schleife.</div>'+
+    combos.map(co=>{
+     const list=fmtRatingList(co.ratings);
+     return '<div class="note" style="margin:10px 0 2px;">'+co.label+' (Par '+co.par+')</div><div class="ratinggrid">'+(list||"")+'</div>'+
+      (co.source?'<div class="ratingsource">Quelle: '+co.source+'</div>':"");
+    }).join("");
   }else{
    ratingBox.innerHTML='<div class="shot">Offizielle Course-Rating-Werte für die drei Neun-Loch-Schleifen (bzw. ihre 18-Loch-Kombinationen) liegen uns noch nicht vor.</div>';
   }
