@@ -315,6 +315,7 @@
     <div class="ovlegend" id="overviewLegend"></div>
     <div class="note" id="overviewHcpNote"></div>
     <button type="button" class="secondary" id="shareOverview">Runde teilen / kopieren</button>
+    <button type="button" class="secondary" id="overviewSubmitServer" style="margin-top:8px;">Ergebnis an Turnierleitung senden</button>
     <div class="hint">Zeigt alle Bahnen des gewählten Platzes mit Länge, Par und – soweit eingetragen – Schlägen, Differenz zu Par und Putts. Tippe auf eine Bahn, um Schläge oder Putts nachträglich zu korrigieren. Punkte/Kreise zeigen die Differenz zu Par, kleine Punkte die Vorgabenstriche je Bahn (sofern Course Rating, Slope und Vorgabe-Rang für den Platz/Abschlag hinterlegt sind). Die Spalte „♀" markiert, dass der Abschlag den Damen-Abschlag nicht überwunden hat (Ball liegt davor oder dazwischen liegen geblieben), „LB" die Anzahl auf dieser Bahn verlorener Bälle (Aus/Wasser) – beides wird pro Bahn erfasst und in OUT, IN und Gesamt aufsummiert. Nicht gespielte Bahnen bleiben leer.</div>
   </div>
 
@@ -426,9 +427,10 @@
     <div class="note" style="margin:4px 16px 0;">Offiziell zählt das Bruttoergebnis (Zählspiel). Netto und Stableford werden zusätzlich angezeigt, wenn im Rundentext Handicap und Abschlag stehen (z. B. „· HCP 21 (G)“).</div>
     <div class="card">
       <h2>Ergebnisse einfügen</h2>
-      <label for="auswertungInput">Pro Platz einmal: alle per „Runde teilen / kopieren“ erzeugten Texte der Gruppe hier einfügen (z. B. aus der WhatsApp-Gruppe kopiert)</label>
+      <label for="auswertungInput">Am einfachsten: unten „Vom Server abrufen“ tippen, sobald die Spieler ihr Ergebnis über „Ergebnis an Turnierleitung senden“ geschickt haben. Alternativ weiterhin manuell: alle per „Runde teilen / kopieren“ erzeugten Texte der Gruppe hier einfügen (z. B. aus der WhatsApp-Gruppe kopiert)</label>
       <textarea id="auswertungInput" placeholder="Hier die kopierten Rundentexte aller Spieler für diesen Platz einfügen …"></textarea>
       <button type="button" id="auswertungRun">Auswerten &amp; speichern</button>
+      <button type="button" class="secondary" id="auswertungFetchServer" style="margin-top:8px;">Vom Server abrufen &amp; auswerten</button>
       <div class="note">Erkannt werden die Textblöcke aus „Runde teilen / kopieren“ (mit den Zeilen „Loch:“ und „Erg.:“). Gewertet wird nach Bruttoschlägen; bei Gleichstand entscheidet das Loch mit dem niedrigsten Stroke Index zuerst (Stechen über die Karte). Nach dem Auswerten wird die Runde für den erkannten Platz gespeichert – du musst sie danach nicht erneut einfügen, und kannst direkt den nächsten Platz einfügen.</div>
     </div>
     <div class="card">
