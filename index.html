@@ -247,11 +247,11 @@
         <span class="badge mono" id="scoreHoleBadge">01</span>
       </div>
       <div class="row">
-        <div><label for="holeScore">Schläge</label><input type="text" inputmode="numeric" pattern="[0-9]*" id="holeScore"></div>
-        <div><label for="holePutts">Putts</label><input type="text" inputmode="numeric" pattern="[0-9]*" id="holePutts"></div>
+        <div><label>Schläge</label><div class="stepper"><button type="button" class="stepper-btn" id="holeScoreMinus" aria-label="Schläge verringern">–</button><div class="stepper-val" id="holeScore">–</div><button type="button" class="stepper-btn" id="holeScorePlus" aria-label="Schläge erhöhen">+</button></div></div>
+        <div><label>Putts</label><div class="stepper"><button type="button" class="stepper-btn" id="holePuttsMinus" aria-label="Putts verringern">–</button><div class="stepper-val" id="holePutts">–</div><button type="button" class="stepper-btn" id="holePuttsPlus" aria-label="Putts erhöhen">+</button></div></div>
       </div>
       <div class="row">
-        <div><label for="holeLost">Verlorene Bälle</label><input type="text" inputmode="numeric" pattern="[0-9]*" id="holeLost"></div>
+        <div><label>Verlorene Bälle</label><div class="stepper"><button type="button" class="stepper-btn" id="holeLostMinus" aria-label="Verlorene Bälle verringern">–</button><div class="stepper-val" id="holeLost">–</div><button type="button" class="stepper-btn" id="holeLostPlus" aria-label="Verlorene Bälle erhöhen">+</button></div></div>
         <div><label>Sonderregel</label><button type="button" class="chip lady-toggle" id="holeLady">Lady</button></div>
       </div>
       <div class="holestepper">
@@ -326,18 +326,18 @@
       <div class="holegrid" id="sheetHoleGrid"></div>
       <div class="sheet-editrow">
         <div>
-          <label for="sheetScore">Schläge</label>
-          <input type="text" inputmode="numeric" pattern="[0-9]*" id="sheetScore">
+          <label>Schläge</label>
+          <div class="stepper"><button type="button" class="stepper-btn" id="sheetScoreMinus" aria-label="Schläge verringern">–</button><div class="stepper-val" id="sheetScore">–</div><button type="button" class="stepper-btn" id="sheetScorePlus" aria-label="Schläge erhöhen">+</button></div>
         </div>
         <div>
-          <label for="sheetPutts">Putts</label>
-          <input type="text" inputmode="numeric" pattern="[0-9]*" id="sheetPutts">
+          <label>Putts</label>
+          <div class="stepper"><button type="button" class="stepper-btn" id="sheetPuttsMinus" aria-label="Putts verringern">–</button><div class="stepper-val" id="sheetPutts">–</div><button type="button" class="stepper-btn" id="sheetPuttsPlus" aria-label="Putts erhöhen">+</button></div>
         </div>
       </div>
       <div class="sheet-editrow">
         <div>
-          <label for="sheetLost">Verlorene Bälle</label>
-          <input type="text" inputmode="numeric" pattern="[0-9]*" id="sheetLost">
+          <label>Verlorene Bälle</label>
+          <div class="stepper"><button type="button" class="stepper-btn" id="sheetLostMinus" aria-label="Verlorene Bälle verringern">–</button><div class="stepper-val" id="sheetLost">–</div><button type="button" class="stepper-btn" id="sheetLostPlus" aria-label="Verlorene Bälle erhöhen">+</button></div>
         </div>
         <div>
           <label>Sonderregel</label>
