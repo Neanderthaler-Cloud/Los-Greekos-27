@@ -48,30 +48,30 @@ const COURSES = [
  G:[429,174,346,136,301,457,316,152,316,351,471,149,295,348,435,123,276,381],
  W:[440,190,367,150,319,467,322,160,336,360,488,164,311,369,450,137,294,390],
  R:[414,144,313,117,268,420,290,125,262,322,417,119,254,311,384,93,237,338]}},
-{id:"lq_a",name:"La Quinta – A San Pedro",pars:[5,4,4,3,4,3,4,3,5],
- si:[5,3,9,17,1,13,15,11,7],
- ratings:{},
+{id:"lq_ab",name:"La Quinta – San Pedro + Ronda",pars:[5,4,4,3,4,3,4,3,5,4,3,4,4,4,5,3,4,4],
+ si:[5,3,9,17,1,13,15,11,7,12,18,2,10,6,8,16,4,14],
+ ratings:{W:{cr:69.8,slope:127},G:{cr:68.4,slope:121},B:{cr:66.8,slope:113},R:{cr:65.2,slope:109}},
  tees:{
- G:[457,308,397,129,400,165,272,136,443],
- W:[479,329,412,140,411,180,285,148,455],
- B:[413,285,376,111,390,153,258,112,419],
- R:[387,277,339,96,367,145,240,95,399]}},
-{id:"lq_b",name:"La Quinta – B Ronda",pars:[4,3,4,4,4,5,3,4,4],
- si:[12,18,2,10,6,8,16,4,14],
- ratings:{},
+ G:[457,308,397,129,400,165,272,136,443,244,105,317,354,319,406,148,338,214],
+ W:[479,329,412,140,411,180,285,148,455,293,147,336,363,347,416,168,353,226],
+ B:[413,285,376,111,390,153,258,112,419,231,90,298,337,299,387,128,314,200],
+ R:[387,277,339,96,367,145,240,95,399,220,75,279,312,282,369,109,305,188]}},
+{id:"lq_ac",name:"La Quinta – San Pedro + Guadaiza",pars:[5,4,4,3,4,3,4,3,5,4,3,4,4,5,3,4,5,4],
+ si:[5,3,9,17,1,13,15,11,7,16,12,10,4,14,18,2,8,6],
+ ratings:{W:{cr:72.0,slope:130},G:{cr:70.4,slope:128},B:{cr:68.4,slope:121},R:{cr:66.5,slope:113}},
  tees:{
- G:[244,105,317,354,319,406,148,338,214],
- W:[293,147,336,363,347,416,168,353,226],
- B:[231,90,298,337,299,387,128,314,200],
- R:[220,75,279,312,282,369,109,305,188]}},
-{id:"lq_c",name:"La Quinta – C Guadaiza",pars:[4,3,4,4,5,3,4,5,4],
- si:[16,12,10,4,14,18,2,8,6],
- ratings:{},
+ G:[457,308,397,129,400,165,272,136,443,250,159,370,326,428,120,407,498,338],
+ W:[479,329,412,140,411,180,285,148,455,263,182,392,339,447,133,432,520,349],
+ B:[413,285,376,111,390,153,258,112,419,228,136,356,303,406,102,386,450,306],
+ R:[387,277,339,96,367,145,240,95,399,212,91,331,291,371,87,360,425,294]}},
+{id:"lq_bc",name:"La Quinta – Ronda + Guadaiza",pars:[4,3,4,4,4,5,3,4,4,4,3,4,4,5,3,4,5,4],
+ si:[12,18,2,10,6,8,16,4,14,16,12,10,4,14,18,2,8,6],
+ ratings:{W:{cr:71.2,slope:130},G:{cr:69.6,slope:124},B:{cr:67.4,slope:120},R:{cr:65.5,slope:112}},
  tees:{
- G:[250,159,370,326,428,120,407,498,338],
- W:[263,182,392,339,447,133,432,520,349],
- B:[228,136,356,303,406,102,386,450,306],
- R:[212,91,331,291,371,87,360,425,294]}}
+ G:[244,105,317,354,319,406,148,338,214,250,159,370,326,428,120,407,498,338],
+ W:[293,147,336,363,347,416,168,353,226,263,182,392,339,447,133,432,520,349],
+ B:[231,90,298,337,299,387,128,314,200,228,136,356,303,406,102,386,450,306],
+ R:[220,75,279,312,282,369,109,305,188,212,91,331,291,371,87,360,425,294]}}
 ];
 /* Taktikhinweise, Herkunft siehe lange Kommentare in frueheren Versionen; acht Plaetze
    vollstaendig (Santana, Cabopino, Santa Maria, Higueron, Los Arqueros, Los Flamingos,
@@ -197,7 +197,8 @@ const HOLE_TACTICS = {
   "Drei Fairwaybunker können den zweiten Schlag blockieren – den Abschlag so platzieren, dass vor den Bunkern freie Sicht bleibt.",
   "Wasser rechts, großes mehrstufiges Grün – Abschlag links/mittig halten, Wasser rechts meiden und die richtige Grünebene anspielen."
  ],
- lq_b:[
+ lq_ab:[
+  undefined,undefined,undefined,undefined,undefined,undefined,undefined,undefined,undefined,
   "Wasser vorm Grün bremst lange Schläger aus – links liegt ein Fairwaybunker; das kleine Grün hat vertrackte Konturen, meist reicht ein kontrollierter Abschlag plus kurzer Annäherungsschlag zum Grün.",
   "Ein steiler Hügel verdeckt das Grün – hoch und kurz über die Kuppe spielen, von der Fahne ist nur die obere Hälfte sichtbar; der große Bunker vorne fängt zu kurze Schläge ab.",
   "Spielt durch den Anstieg wie rund 400 m – der zweite Schlag braucht bis zu drei Schläger mehr; das Fairway ist breit und sattelförmig, wer sich rechts an die Bäume hält, verliert die Sicht aufs Grün.",
@@ -208,7 +209,28 @@ const HOLE_TACTICS = {
   "Gerade und leicht bergab – links begleitet ein See die Bahn von rund 250 m bis 20 m vors Grün, rechts hinter dem Cartweg ist Aus; ein kontrollierter Abschlag ist hier die vernünftige Wahl, das mehrstufige Grün ist tückisch.",
   "Vom hinteren Abschlag in Reichweite für den Drive – rechts vom Grün wacht Wasser, links verläuft Aus; daher die Grünmitte anspielen, denn die steile Böschung links lässt einen verunglückten Chip schnell wahrscheinlich werden."
  ],
- lq_c:[
+ lq_ac:[
+  undefined,undefined,undefined,undefined,undefined,undefined,undefined,undefined,undefined,
+  "Aufs weiße Haus am linken Hang zielen, die Senke rund 100 m vor dem Grün meiden – vorne liegen Bunker, dahinter ist Aus.",
+  "Insel-Grün, komplett von Wasser umgeben – einen Schläger mehr nehmen, kein Lay-up möglich.",
+  "Aus links hinter den Bäumen – eher rechts verfehlen; zwei Bunker liegen bei rund 240 m in Fairwaymitte, am erhöhten Grün liegen Bunker links und zwei rechts.",
+  "Linksdogleg mit blindem, bergauf verlaufendem Abschlag – auf die quadratische Villa am Hang zielen und bis zur Kuppe (ca. 200 m) spielen; der Anstieg kostet zwei bis drei Schläger mehr, eine hintere Fahne ist kaum zu erreichen.",
+  "Den Abschlag voll durchziehen – links vom Grün liegt eine Schlucht (Barranca), vorne rechts ein Bunker; das Grün nur aus mittlerer Distanz oder kürzer angreifen, sonst lieber auf kurze Distanz vorlegen.",
+  "Erhöhter Abschlag, zweistufiges Grün – auf der richtigen Hälfte landen, idealerweise unterhalb der Fahne; links liegen drei kleine Bunker, rechts ein großer.",
+  "Langes Linksdogleg – die verlockende Linie führt über den Bunker an der Innenkurve, sicherer ist es rund 20 m rechts vom Cartweg; die Ausweichzone am steilen rechten Hang verlängert den Anspielschlag, am von Kiefern gesäumten Grün liegen Bunker beidseitig und hinten ist Aus.",
+  "Die ersten 150 m links sind Wasser mit Aus-Zaun dahinter – auf die Fairwaybunker rechts zielen; ein Cartweg quert 80 m vor dem Grün, die meisten legen davor vor. Das schmale Grün ist beidseitig gebunkert, mit Gefahr links.",
+  "Zum Fairway müssen rund 150 m Wasser carry-gespielt werden, danach dreht die Bahn nach rechts und steigt an – das Loch spielt länger, als die Karte zeigt. Der Bunker bei ca. 190 m rechts ist die aggressive Linie; links stehen Bäume, vor dem Grün liegen fünf Pot-Bunker."
+ ],
+ lq_bc:[
+  "Wasser vorm Grün bremst lange Schläger aus – links liegt ein Fairwaybunker; das kleine Grün hat vertrackte Konturen, meist reicht ein kontrollierter Abschlag plus kurzer Annäherungsschlag zum Grün.",
+  "Ein steiler Hügel verdeckt das Grün – hoch und kurz über die Kuppe spielen, von der Fahne ist nur die obere Hälfte sichtbar; der große Bunker vorne fängt zu kurze Schläge ab.",
+  "Spielt durch den Anstieg wie rund 400 m – der zweite Schlag braucht bis zu drei Schläger mehr; das Fairway ist breit und sattelförmig, wer sich rechts an die Bäume hält, verliert die Sicht aufs Grün.",
+  "Halbmondförmige Bahn mit nach rechts versetztem Grün – rechts bei rund 240 m säumen Bunker die Kante, zwei weitere liegen rechts vom Grün; die Vorderseite ist offen, drumherum wellt sich das Gelände.",
+  "90°-Dogleg nach rechts, die Ecke liegt bei etwa 210 m mit Bunkern im Innenknick – bis zur 100-Meter-Marke vorlegen; das kleine Grün hat rechts einen Bunker und Bäume, links droht ein schwieriger Chip.",
+  "Rechtsdogleg mit Grün in der linken Ecke – auf die 150-Meter-Marke am linken Rand zielen und den Ball leicht nach rechts formen.",
+  "Bergab auf ein langes, schmales Grün (ca. 35 m tief) – große Bunker flankieren beide Seiten, dahinter wartet dichter Rough.",
+  "Gerade und leicht bergab – links begleitet ein See die Bahn von rund 250 m bis 20 m vors Grün, rechts hinter dem Cartweg ist Aus; ein kontrollierter Abschlag ist hier die vernünftige Wahl, das mehrstufige Grün ist tückisch.",
+  "Vom hinteren Abschlag in Reichweite für den Drive – rechts vom Grün wacht Wasser, links verläuft Aus; daher die Grünmitte anspielen, denn die steile Böschung links lässt einen verunglückten Chip schnell wahrscheinlich werden.",
   "Aufs weiße Haus am linken Hang zielen, die Senke rund 100 m vor dem Grün meiden – vorne liegen Bunker, dahinter ist Aus.",
   "Insel-Grün, komplett von Wasser umgeben – einen Schläger mehr nehmen, kein Lay-up möglich.",
   "Aus links hinter den Bäumen – eher rechts verfehlen; zwei Bunker liegen bei rund 240 m in Fairwaymitte, am erhöhten Grün liegen Bunker links und zwei rechts.",
@@ -340,7 +362,7 @@ const HOLE_TACTICS = {
   {d:28.3,w:24.7,a:530,f:{m:0.73,from:"hinten",to:"vorne"}},
   {d:32.0,w:27.4,a:687,f:{m:0.88,from:"hinten",to:"vorne"}},
  ],
- lq_a:[
+ lq_ab:[
   {d:21.9,w:25.6,a:409,f:{m:0.25,from:"hinten-links",to:"vorne-rechts"}},
   {d:21.9,w:20.1,a:325,f:{m:0.55,from:"hinten-rechts",to:"vorne-links"}},
   {d:28.3,w:26.5,a:502,f:{m:0.25,from:"hinten",to:"vorne"}},
@@ -350,8 +372,30 @@ const HOLE_TACTICS = {
   {d:25.6,w:27.4,a:455,f:{m:0.67,from:"rechts",to:"links"}},
   {d:30.2,w:24.7,a:548,f:{m:0.64,from:"hinten",to:"vorne"}},
   {d:26.5,w:23.8,a:483,f:{m:1.07,from:"hinten",to:"vorne"}},
+  undefined,undefined,undefined,undefined,undefined,undefined,undefined,undefined,undefined
  ],
- lq_c:[
+ lq_ac:[
+  {d:21.9,w:25.6,a:409,f:{m:0.25,from:"hinten-links",to:"vorne-rechts"}},
+  {d:21.9,w:20.1,a:325,f:{m:0.55,from:"hinten-rechts",to:"vorne-links"}},
+  {d:28.3,w:26.5,a:502,f:{m:0.25,from:"hinten",to:"vorne"}},
+  {d:22.9,w:30.2,a:492,f:{m:0.3,from:"hinten",to:"vorne"}},
+  {d:22.9,w:25.6,a:474,f:{m:0.46,from:"hinten-links",to:"vorne-rechts"}},
+  {d:26.5,w:20.1,a:399,f:{m:0.49,from:"hinten",to:"vorne"}},
+  {d:25.6,w:27.4,a:455,f:{m:0.67,from:"rechts",to:"links"}},
+  {d:30.2,w:24.7,a:548,f:{m:0.64,from:"hinten",to:"vorne"}},
+  {d:26.5,w:23.8,a:483,f:{m:1.07,from:"hinten",to:"vorne"}},
+  {d:23.8,w:17.4,a:260,f:{m:0.25,from:"hinten-links",to:"vorne-rechts"}},
+  {d:32.9,w:30.2,a:669,f:{m:0.91,from:"hinten",to:"vorne"}},
+  {d:35.7,w:19.2,a:502,f:{m:1.43,from:"hinten",to:"vorne"}},
+  {d:28.3,w:31.1,a:585,f:{m:1.01,from:"hinten",to:"vorne"}},
+  {d:35.7,w:38.4,a:687,f:{m:0.79,from:"hinten",to:"vorne"}},
+  {d:36.6,w:23.8,a:557,f:{m:1.01,from:"hinten-links",to:"vorne-rechts"}},
+  {d:32.9,w:39.3,a:790,f:{m:0.58,from:"vorne-links",to:"hinten-rechts"}},
+  {d:37.5,w:25.6,a:632,f:{m:0.37,from:"vorne-rechts",to:"hinten-links"}},
+  {d:27.4,w:26.5,a:548,f:{m:1.07,from:"hinten-rechts",to:"vorne-links"}},
+ ],
+ lq_bc:[
+  undefined,undefined,undefined,undefined,undefined,undefined,undefined,undefined,undefined,
   {d:23.8,w:17.4,a:260,f:{m:0.25,from:"hinten-links",to:"vorne-rechts"}},
   {d:32.9,w:30.2,a:669,f:{m:0.91,from:"hinten",to:"vorne"}},
   {d:35.7,w:19.2,a:502,f:{m:1.43,from:"hinten",to:"vorne"}},

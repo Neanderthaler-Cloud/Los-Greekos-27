@@ -120,7 +120,8 @@ const HOLE_TACTICS_SHORT = {
   "Den Abschlag so platzieren, dass vor den drei Fairwaybunkern freie Sicht bleibt – diese könnten sonst den zweiten Schlag blockieren.",
   "Abschlag links/mittig halten, Wasser rechts meiden – das große, mehrstufige Grün verlangt, die richtige Ebene anzuspielen statt nur die Fahne zu attackieren."
  ],
- lq_b:[
+ lq_ab:[
+  undefined,undefined,undefined,undefined,undefined,undefined,undefined,undefined,undefined,
   "Das Wasser vorm Grün bremst ohnehin nur lange Schläger aus und bleibt für 175 m Carry kein Thema – ruhig kontrolliert vom Abschlag und mit kurzem Anspielschlag zum kleinen, konturierten Grün spielen, links liegt ein Fairwaybunker.",
   "Unverändert: Hoch und kurz über die Kuppe spielen, von der Fahne ist nur die obere Hälfte sichtbar – der große Bunker vorne fängt zu kurze Schläge ab.",
   "Der Anstieg spielt für 175 m Carry gefühlt noch länger, als die ohnehin genannten „rund 400 m” vermuten lassen – beim zweiten Schlag ruhig drei bis vier Schläger mehr einplanen. Rechts an den Bäumen geht die Sicht aufs Grün verloren.",
@@ -131,7 +132,28 @@ const HOLE_TACTICS_SHORT = {
   "Der See links begleitet die Bahn bis 20 m vors Grün – mit 175 m Carry bleibt genug Abstand dazu, trotzdem kontrolliert abschlagen und das mehrstufige Grün mit Respekt anspielen.",
   "Vom hinteren Abschlag ist dieses Loch nur für lange Schläger in Reichweite; für 175 m Carry bleibt es ein normaler Drive plus Annäherung. Rechts wacht Wasser, links verläuft Aus; daher die Grünmitte anspielen, denn die steile Böschung links macht einen verunglückten Chip wahrscheinlich."
  ],
- lq_c:[
+ lq_ac:[
+  undefined,undefined,undefined,undefined,undefined,undefined,undefined,undefined,undefined,
+  "Aufs weiße Haus am linken Hang zielen bleibt der richtige Plan – die Senke rund 100 m vor dem Grün liegt für 175 m Carry ohnehin meist außer Reichweite. Bunker liegen vorne; dahinter ist Aus.",
+  "Unverändert: Einen Schläger mehr nehmen, das Insel-Grün ist komplett von Wasser umgeben, ein Lay-up ist nicht möglich.",
+  "Die beiden Bunker bei rund 240 m in Fairwaymitte liegen für 175 m Carry außer Reichweite – trotzdem eher rechts verfehlen als links, wo Aus hinter Bäumen droht. Am erhöhten Grün liegen Bunker links und zwei rechts.",
+  "Die Fairwaykuppe bei rund 200 m, auf die man zur quadratischen Villa am Hang zielt, liegt für 175 m Carry knapp außer Reichweite – der Anstieg kostet dadurch eher drei bis vier Schläger mehr. Eine hintere Fahne bleibt praktisch unerreichbar.",
+  "Mit 175 m Carry braucht dieses Loch meist einen zusätzlichen Schlag – den Abschlag trotzdem voll durchziehen, aber danach eher auf kurze Distanz vorlegen als aus mittlerer Distanz anzugreifen. Links vom Grün liegt die Schlucht (Barranca), vorne rechts ein Bunker.",
+  "Unverändert: Auf der richtigen Grünhälfte landen, idealerweise unterhalb der Fahne – links liegen drei kleine Bunker, rechts ein großer.",
+  "Die verlockende Linie über den Bunker an der Innenkurve bringt für 175 m Carry ohnehin keinen Vorteil – die sichere Linie rund 20 m rechts vom Cartweg wählen. Am von Kiefern gesäumten Grün liegen Bunker beidseitig; hinten ist Aus.",
+  "Auf die Fairwaybunker rechts zielen bleibt der Plan; die ersten 150 m links sind Wasser mit Aus-Zaun dahinter. Der Cartweg quert 80 m vor dem Grün, auch hier lieber davor vorlegen. Das schmale Grün ist beidseitig gebunkert, mit Gefahr links.",
+  "Die 150 m Wasser-Carry zum Fairway sind für 175 m Carry eine echte Herausforderung – im Zweifel lieber vom Abschlag voll durchziehen, denn Bahn und Wind machen das Loch ohnehin länger, als die Karte zeigt. Danach dreht die Bahn nach rechts an; vor dem Grün liegen fünf Pot-Bunker."
+ ],
+ lq_bc:[
+  "Das Wasser vorm Grün bremst ohnehin nur lange Schläger aus und bleibt für 175 m Carry kein Thema – ruhig kontrolliert vom Abschlag und mit kurzem Anspielschlag zum kleinen, konturierten Grün spielen, links liegt ein Fairwaybunker.",
+  "Unverändert: Hoch und kurz über die Kuppe spielen, von der Fahne ist nur die obere Hälfte sichtbar – der große Bunker vorne fängt zu kurze Schläge ab.",
+  "Der Anstieg spielt für 175 m Carry gefühlt noch länger, als die ohnehin genannten „rund 400 m” vermuten lassen – beim zweiten Schlag ruhig drei bis vier Schläger mehr einplanen. Rechts an den Bäumen geht die Sicht aufs Grün verloren.",
+  "Die Bunker, die ab rund 240 m die rechte Kante säumen, kommen für 175 m Carry nicht in Reichweite – einfach die breite Fairwaymitte anspielen, die Vorderseite des nach rechts versetzten Grüns ist offen.",
+  "Die Ecke des 90°-Doglegs bei rund 210 m liegt für 175 m Carry außer Reichweite – trotzdem in diese Richtung vorlegen, bis zur 100-Meter-Marke reicht. Das kleine Grün hat rechts Bunker und Bäume; links droht ein schwieriger Chip.",
+  "Auf die 150-Meter-Marke am linken Rand zielen und den Ball leicht nach rechts formen – das gilt unabhängig von der Schlagweite. Bei 175 m Carry bleibt dafür aber ein deutlich längerer Rest zum Grün in der linken Ecke.",
+  "Unverändert: Große Bunker flankieren beide Seiten des langen, schmalen Grüns, dahinter wartet dichter Rough – das Grün möglichst mittig anspielen.",
+  "Der See links begleitet die Bahn bis 20 m vors Grün – mit 175 m Carry bleibt genug Abstand dazu, trotzdem kontrolliert abschlagen und das mehrstufige Grün mit Respekt anspielen.",
+  "Vom hinteren Abschlag ist dieses Loch nur für lange Schläger in Reichweite; für 175 m Carry bleibt es ein normaler Drive plus Annäherung. Rechts wacht Wasser, links verläuft Aus; daher die Grünmitte anspielen, denn die steile Böschung links macht einen verunglückten Chip wahrscheinlich.",
   "Aufs weiße Haus am linken Hang zielen bleibt der richtige Plan – die Senke rund 100 m vor dem Grün liegt für 175 m Carry ohnehin meist außer Reichweite. Bunker liegen vorne; dahinter ist Aus.",
   "Unverändert: Einen Schläger mehr nehmen, das Insel-Grün ist komplett von Wasser umgeben, ein Lay-up ist nicht möglich.",
   "Die beiden Bunker bei rund 240 m in Fairwaymitte liegen für 175 m Carry außer Reichweite – trotzdem eher rechts verfehlen als links, wo Aus hinter Bäumen droht. Am erhöhten Grün liegen Bunker links und zwei rechts.",
