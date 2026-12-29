@@ -39,6 +39,9 @@ textarea{font-family:inherit;min-height:170px;resize:vertical;}
 .ranktotal{font-weight:700;font-family:"IBM Plex Mono",monospace;white-space:nowrap;}
 .ranknote{margin:-4px 0 6px;padding-left:42px;}
 .rankwarn{color:var(--muted);font-weight:400;font-size:0.85em;}
+.rankrow.has-extra{grid-template-columns:34px 1fr auto auto auto;}
+.ranknet,.rankstbl{font-family:"IBM Plex Mono",monospace;white-space:nowrap;color:var(--muted);text-align:right;}
+.rankrow.rankhead .ranknet,.rankrow.rankhead .rankstbl{color:var(--muted);}
 .row{display:flex;gap:10px;}
 .hcprow{align-items:center;}
 .hcprow select{flex:1;}
