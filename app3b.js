@@ -84,11 +84,17 @@ function buildClubScene(t){
  s+='</svg>';
  return s;
 }
-function fmtRatingList(ratings){
- if(!ratings||!Object.keys(ratings).length)return null;
- return TEE_ORDER.filter(k=>ratings[k]).map(k=>{
-  const r=ratings[k];
-  return '<div class="ratingchip"><b>'+TEE_LABELS[k]+'</b>CR '+r.cr.toFixed(1)+' · Slope '+r.slope+'</div>';
+const UNRATED_TEE_NOTE={santana:{B:"Champions Tees, nicht amtlich gerated"}};
+function fmtRatingList(c){
+ const ratings=c&&c.ratings;
+ const tees=c&&c.tees;
+ const keys=TEE_ORDER.filter(k=>(ratings&&ratings[k])||(tees&&tees[k]));
+ if(!keys.length)return null;
+ return keys.map(k=>{
+  const r=ratings&&ratings[k];
+  const note=UNRATED_TEE_NOTE[c.id]&&UNRATED_TEE_NOTE[c.id][k];
+  if(r)return '<div class="ratingchip"><b>'+TEE_LABELS[k]+'</b>CR '+r.cr.toFixed(1)+' · Slope '+r.slope+'</div>';
+  return '<div class="ratingchip"><b>'+TEE_LABELS[k]+'</b>'+(note?note:"nicht gerated")+'</div>';
  }).join("");
 }
 const CLUB_MAPS={arqueros:"https://www.ariad.golf/embed/courses/los-arqueros-golf-country-club-benahavis-andalucia--df76050d-2d34-5f3f-908d-d16623fed3af/3d",flamingos:"https://www.ariad.golf/embed/courses/villa-padierna-golf-club-flamingos-benahavis-andalucia--00fa9dc2-c66f-5bc9-8cd4-c037eb8f8c48/3d",santana:"https://www.ariad.golf/embed/courses/santana-golf-country-club-mijas-costa-andalucia--ba9c7c7a-4003-5c3b-9a72-433e36af340e/3d",cabopino:"https://www.ariad.golf/embed/courses/cabopino-golf-marbella-andalucia--6b17fd30-3123-54bd-bb27-42f747fb056a/3d",higueron:"https://www.ariad.golf/embed/courses/higueron-marbella-golf-resort-marbella-andalucia--c90e6fc4-7810-5d84-9881-f9adc7c10697/3d",santamaria:"https://www.ariad.golf/embed/courses/santa-maria-golf-country-club-marbella-andalucia--0df6298d-87ff-58f6-936a-81ea711d9e41/3d",lq_ac:"https://www.ariad.golf/embed/courses/la-quinta-golf-country-club-san-pedro-guadaiza-benahavis-andalucia--1dcdb343-2556-5fbb-babd-8cc3c650ece0/3d"};
@@ -118,7 +124,7 @@ function renderClubInfo(){
   contactCard.style.display="none";
  }
  const ratingBox=$("clubInfoRating");
- const list=fmtRatingList(c.ratings);
+ const list=fmtRatingList(c);
  ratingBox.innerHTML=list?('<div class="ratinggrid">'+list+'</div>'+(isLQ&&LQ_RATING_SOURCE[c.id]?'<div class="ratingsource">Quelle: '+LQ_RATING_SOURCE[c.id]+'</div>':"")):'<div class="shot">Für diesen Platz liegt uns noch kein Course Rating vor.</div>';
  const mapCard=$("clubInfoMapCard");
  const mapUrl=CLUB_MAPS[c.id];
