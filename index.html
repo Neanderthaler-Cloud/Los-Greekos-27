@@ -188,7 +188,7 @@
     </div>
     <div class="card" id="bahnCard">
       <div class="card-head hoyo-head">
-        <h2>Hoyo</h2>
+        <h2>Loch</h2>
         <span class="badge mono" id="holeBadge">01</span>
       </div>
       <span class="meta mono" id="metaLine">–</span>
@@ -196,7 +196,7 @@
       <input type="hidden" id="length">
       <label for="holeJump">Loch direkt wählen</label>
       <select id="holeJump"></select>
-      <label>Fahnenposition (heutiges Pin-Sheet)</label>
+      <label>Fahnenposition (laut heutiger Stecktabelle)</label>
       <div class="chiprow pinrow" id="pinRow">
         <button type="button" class="chip" data-pin="F">Vorne</button>
         <button type="button" class="chip" data-pin="M">Mitte</button>
@@ -216,7 +216,7 @@
         </button>
       </div>
       <div class="note">Schematische Orientierungsskizze (Par, Länge, grobe Form) – keine vermessene Darstellung des realen Lochverlaufs.</div>
-      <button type="button" class="secondary" id="yardageBtn">Yardagebook öffnen</button>
+      <button type="button" class="secondary" id="yardageBtn">Streckenheft öffnen</button>
       <div class="note" id="yardageNote" style="margin-top:6px;"></div>
       <button type="button" class="secondary" id="mapBtn" style="margin-top:10px;">3D-Platzkarte öffnen ↗</button>
       <div class="note" id="mapNote" style="margin-top:6px;"></div>
@@ -351,7 +351,7 @@
   <div class="sheet-overlay pdf-overlay" id="yardageOverlay">
     <div class="sheet pdf-sheet">
       <div class="pdf-bar">
-        <h2 id="yardageOverlayTitle">Yardagebook</h2>
+        <h2 id="yardageOverlayTitle">Streckenheft</h2>
         <button type="button" class="navbtn" id="yardageClose" aria-label="Schließen">
           <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
         </button>
@@ -441,7 +441,7 @@
         <button type="button" class="secondary" id="auswertungShare">Tagesergebnis teilen / kopieren</button>
         <button type="button" class="secondary" id="auswertungReset" style="display:none;">Platz zurücksetzen</button>
       </div>
-      <button type="button" class="secondary" id="auswertungResetAll" style="margin-top:8px;">Alles zurücksetzen (alle 7 Plätze)</button>
+      <button type="button" class="secondary" id="auswertungResetAll" style="margin-top:8px;">Alles zurücksetzen (alle Plätze)</button>
       <div class="note" style="margin-top:14px;padding:10px 12px;border:1.5px solid #c0392b;border-radius:var(--r-sm);background:rgba(192,57,43,0.12);color:#f3b9b0;font-weight:600;">Nur vor Turnierbeginn verwenden! Setzt zusätzlich auf allen sechs Handys die dort lokal gespielten Testrunden/Scorecards zurück – automatisch, sobald die App dort als Nächstes geöffnet wird. Nach Turnierstart nicht mehr antippen, sonst gehen echte Turnierergebnisse verloren.</div>
       <button type="button" class="secondary" id="auswertungCentralReset" style="margin-top:8px;border-color:#c0392b;color:#f3b9b0;">Scorecards aller Spieler zentral zurücksetzen</button>
     </div>
