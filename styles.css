@@ -26,8 +26,6 @@ input[type="number"],input[inputmode="numeric"]{font-family:"IBM Plex Mono",ui-m
 .topbar h1{font-size:1.1rem;margin:0;flex:1;color:var(--text);font-family:"Fraunces","IBM Plex Sans Condensed",serif;font-weight:600;}
 .topbar .badge{font-size:1.7rem;font-weight:700;background:linear-gradient(180deg,#b7e07a,var(--accent));color:var(--accent-text);min-width:54px;text-align:center;padding:8px 10px;line-height:1;border-radius:var(--r-md);box-shadow:0 5px 12px rgba(70,140,30,0.38),inset 0 1.5px 0 rgba(255,255,255,0.6),inset 0 -2px 0 rgba(0,0,0,0.15);}
 .card{position:relative;background:linear-gradient(180deg,rgba(255,255,255,0.09),rgba(255,255,255,0) 45%),var(--panel);border:1.5px solid var(--border);border-radius:var(--r-lg);padding:16px 18px;margin-bottom:22px;box-shadow:0 14px 30px rgba(4,14,3,0.55),inset 0 1.5px 0 rgba(255,255,255,0.14),inset 0 -2px 0 rgba(0,0,0,0.32),inset 2px 0 4px rgba(255,255,255,0.05),inset -2px 0 5px rgba(0,0,0,0.22);}
-.backtop-btn{position:absolute;top:14px;right:16px;width:30px;height:30px;padding:0;margin:0;border-radius:999px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,rgba(255,255,255,0.08),rgba(255,255,255,0) 55%),var(--field);border:1.5px solid var(--border);color:var(--muted);box-shadow:0 3px 8px rgba(4,14,3,0.35),inset 0 1px 0 rgba(255,255,255,0.12),inset 0 -1.5px 0 rgba(0,0,0,0.25);}
-.backtop-btn svg{width:16px;height:16px;flex:none;}
 .card-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 10px;margin-bottom:10px;}
 .card h2{font-size:0.95rem;margin:0;color:var(--text);font-weight:600;font-family:"Fraunces","IBM Plex Sans Condensed",serif;flex:1 1 auto;min-width:0;}
 .meta{color:var(--accent);font-size:0.85rem;flex:0 1 auto;white-space:nowrap;}
@@ -60,7 +58,6 @@ button:disabled{opacity:0.4;box-shadow:none;transform:none;}
 .navrow button{margin-top:0;}
 .hoyo-head h2{font-size:1.7rem;}
 .hoyo-head .badge{font-size:2.3rem;min-width:66px;padding:8px 12px;}
-.backtop-btn ~ .card-head.hoyo-head{padding-right:42px;}
 .holestepper{display:flex;align-items:center;justify-content:space-between;margin-top:14px;}
 .holearrow{width:64px;height:64px;}
 .holearrow svg{width:30px;height:30px;}
@@ -83,6 +80,7 @@ button:disabled{opacity:0.4;box-shadow:none;transform:none;}
 .scoreline .n.small{font-size:0.92rem;}
 .scoreline .l{font-size:0.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.04em;margin-top:2px;}
 .segtabs{display:flex;gap:4px;background:var(--field);border:1.5px solid var(--border);border-radius:999px;padding:4px;margin-bottom:16px;box-shadow:inset 0 2px 5px rgba(0,0,0,0.3),inset 0 -1px 0 rgba(255,255,255,0.03);}
+#cardTabs{position:sticky;top:0;z-index:5;background:var(--bg);}
 .segtabs button{flex:1;margin:0;padding:9px 6px;border:none;border-radius:999px;background:transparent;color:var(--muted);font-size:0.86rem;font-weight:700;font-family:inherit;box-shadow:none;}
 .segtabs button.active{background:linear-gradient(180deg,#b7e07a,var(--accent));color:var(--accent-text);box-shadow:0 2px 6px rgba(70,140,30,0.35),inset 0 1px 0 rgba(255,255,255,0.4),inset 0 -1.5px 0 rgba(0,0,0,0.15);}
 .subpanel{display:none;}
@@ -93,10 +91,6 @@ button:disabled{opacity:0.4;box-shadow:none;transform:none;}
 .lady-toggle{margin-top:0;padding:11px 13px;white-space:nowrap;}
 .chiprow.pinrow{flex-wrap:nowrap;gap:6px;}
 .chiprow.pinrow .chip{flex:1 1 0;padding:6px 4px;font-size:0.78rem;text-align:center;}
-.quickjump{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow-x:auto;background:var(--bg);padding:10px 0;margin:0 0 14px;border-bottom:1.5px solid var(--border);-webkit-overflow-scrolling:touch;transform:translateZ(0);-webkit-transform:translateZ(0);will-change:transform;}
-.quickjump::-webkit-scrollbar{display:none;}
-.quickjump .chip{flex:none;width:auto;margin-top:0;white-space:nowrap;}
-#screenCard .card{scroll-margin-top:82px;}
 .scoretable{width:100%;border-collapse:collapse;font-size:0.85rem;}
 .scoretable th, .scoretable td{padding:7px 4px;text-align:center;border-bottom:1px dashed var(--border);}
 .scoretable th{color:var(--accent);font-weight:700;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.03em;}

@@ -180,12 +180,6 @@
         </svg>
       </button>
     </div>
-    <div class="quickjump" id="cardQuickjump">
-      <button type="button" class="chip" data-jump="sketchCard">Skizze</button>
-      <button type="button" class="chip" data-jump="tacticsCard">Taktik</button>
-      <button type="button" class="chip" data-jump="calcCard">Schläger</button>
-      <button type="button" class="chip" data-jump="scoreEntryCard">Score</button>
-    </div>
     <div class="card" id="bahnCard">
       <div class="card-head hoyo-head">
         <h2>Loch</h2>
@@ -203,67 +197,71 @@
         <button type="button" class="chip" data-pin="B">Hinten</button>
       </div>
     </div>
-    <div class="decision-row" id="decisionRow">
-    <div class="card" id="sketchCard">
-      <button type="button" class="backtop-btn" data-jump="top" aria-label="Nach oben"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 15l6-6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <div class="card-head">
-        <h2>Lochskizze</h2>
-      </div>
-      <div class="holesketch-wrap">
-        <div class="holesketch" id="holeSketch"></div>
-        <button type="button" class="greenhelp-btn" id="greenHelpBtn" aria-label="Grünlesehilfe öffnen">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 15c3-4 6-4 9 0s6 4 9 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4 9c3-4 6-4 9 0s6 4 9 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        </button>
-      </div>
-      <div class="note">Schematische Orientierungsskizze (Par, Länge, grobe Form) – keine vermessene Darstellung des realen Lochverlaufs.</div>
-      <button type="button" class="secondary" id="yardageBtn">Streckenheft öffnen</button>
-      <div class="note" id="yardageNote" style="margin-top:6px;"></div>
-      <button type="button" class="secondary" id="mapBtn" style="margin-top:10px;">3D-Platzkarte öffnen ↗</button>
-      <div class="note" id="mapNote" style="margin-top:6px;"></div>
+    <div class="segtabs" id="cardTabs">
+      <button type="button" class="active" id="tabVorbereitungBtn">Vorbereitung</button>
+      <button type="button" id="tabScoreBtn">Score</button>
     </div>
-    <div class="card" id="tacticsCard">
-      <button type="button" class="backtop-btn" data-jump="top" aria-label="Nach oben"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 15l6-6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <div class="card-head">
-        <h2>Taktik</h2>
+    <div class="subpanel active" id="panelVorbereitung">
+      <div class="decision-row" id="decisionRow">
+      <div class="card" id="sketchCard">
+        <div class="card-head">
+          <h2>Lochskizze</h2>
+        </div>
+        <div class="holesketch-wrap">
+          <div class="holesketch" id="holeSketch"></div>
+          <button type="button" class="greenhelp-btn" id="greenHelpBtn" aria-label="Grünlesehilfe öffnen">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 15c3-4 6-4 9 0s6 4 9 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4 9c3-4 6-4 9 0s6 4 9 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <div class="note">Schematische Orientierungsskizze (Par, Länge, grobe Form) – keine vermessene Darstellung des realen Lochverlaufs.</div>
+        <button type="button" class="secondary" id="yardageBtn">Streckenheft öffnen</button>
+        <div class="note" id="yardageNote" style="margin-top:6px;"></div>
+        <button type="button" class="secondary" id="mapBtn" style="margin-top:10px;">3D-Platzkarte öffnen ↗</button>
+        <div class="note" id="mapNote" style="margin-top:6px;"></div>
       </div>
-      <div class="chiprow" id="tacticsModeRow" style="margin-bottom:10px;">
-        <button type="button" class="chip" data-mode="normal">Normal</button>
-        <button type="button" class="chip" data-mode="short">Kurzer Schläger (175 m)</button>
+      <div class="card" id="tacticsCard">
+        <div class="card-head">
+          <h2>Taktik</h2>
+        </div>
+        <div class="chiprow" id="tacticsModeRow" style="margin-bottom:10px;">
+          <button type="button" class="chip" data-mode="normal">Normal</button>
+          <button type="button" class="chip" data-mode="short">Kurzer Schläger (175 m)</button>
+        </div>
+        <div id="tacticsBox" class="result"></div>
+        <div class="note">Eigene Platznotizen (Stand Februar), bezogen auf Mitte/Weiß-Tee – ergänzt die automatische Schlägerfolge unten, ersetzt aber nicht den Blick aufs Pin-Sheet vor Ort. Die Variante „Kurzer Schläger" passt die Hinweise auf einen Driver mit rund 175 m Carry an.</div>
       </div>
-      <div id="tacticsBox" class="result"></div>
-      <div class="note">Eigene Platznotizen (Stand Februar), bezogen auf Mitte/Weiß-Tee – ergänzt die automatische Schlägerfolge unten, ersetzt aber nicht den Blick aufs Pin-Sheet vor Ort. Die Variante „Kurzer Schläger" passt die Hinweise auf einen Driver mit rund 175 m Carry an.</div>
+      </div>
+      <div class="card" id="calcCard">
+        <h2>Schlägerfolge</h2>
+        <button type="button" id="calc">Schlägerfolge berechnen</button>
+        <div class="note">Nutzt die Layup-Zone aus den Einstellungen (Reiter „Entfernungen").</div>
+      </div>
     </div>
-    </div>
-    <div class="card" id="calcCard">
-      <button type="button" class="backtop-btn" data-jump="top" aria-label="Nach oben"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 15l6-6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <h2>Schlägerfolge</h2>
-      <button type="button" id="calc">Schlägerfolge berechnen</button>
-      <div class="note">Nutzt die Layup-Zone aus den Einstellungen (Reiter „Entfernungen").</div>
-    </div>
-    <div class="card" id="scoreEntryCard">
-      <button type="button" class="backtop-btn" data-jump="top" aria-label="Nach oben"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 15l6-6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <div class="card-head hoyo-head">
-        <h2>Score</h2>
-        <span class="badge mono" id="scoreHoleBadge">01</span>
+    <div class="subpanel" id="panelScore">
+      <div class="card" id="scoreEntryCard">
+        <div class="card-head hoyo-head">
+          <h2>Score</h2>
+          <span class="badge mono" id="scoreHoleBadge">01</span>
+        </div>
+        <div class="row">
+          <div><label>Schläge</label><div class="stepper"><button type="button" class="stepper-btn" id="holeScoreMinus" aria-label="Schläge verringern">–</button><div class="stepper-val" id="holeScore">0</div><button type="button" class="stepper-btn" id="holeScorePlus" aria-label="Schläge erhöhen">+</button></div></div>
+          <div><label>Putts</label><div class="stepper"><button type="button" class="stepper-btn" id="holePuttsMinus" aria-label="Putts verringern">–</button><div class="stepper-val" id="holePutts">0</div><button type="button" class="stepper-btn" id="holePuttsPlus" aria-label="Putts erhöhen">+</button></div></div>
+        </div>
+        <div class="row">
+          <div><label>Verlorene Bälle</label><div class="stepper"><button type="button" class="stepper-btn" id="holeLostMinus" aria-label="Verlorene Bälle verringern">–</button><div class="stepper-val" id="holeLost">0</div><button type="button" class="stepper-btn" id="holeLostPlus" aria-label="Verlorene Bälle erhöhen">+</button></div></div>
+          <div><label>Sonderregel</label><button type="button" class="chip lady-toggle" id="holeLady">Lady</button></div>
+        </div>
+        <div class="holestepper">
+          <button type="button" class="navbtn holearrow" id="holePrev" aria-label="Vorheriges Loch"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <span class="holestep-label">Loch <span id="holeStepNum">1</span>/<span id="holeStepTotal">18</span></span>
+          <button type="button" class="navbtn holearrow" id="holeNext" aria-label="Nächstes Loch"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+        <div class="navrow">
+          <button type="button" class="secondary" id="resetRound">Runde zurücksetzen</button>
+          <button type="button" class="secondary" id="openOverview">Scorecard</button>
+        </div>
+        <button type="button" class="secondary" id="undoReset" style="display:none;">Zurücksetzen rückgängig machen</button>
       </div>
-      <div class="row">
-        <div><label>Schläge</label><div class="stepper"><button type="button" class="stepper-btn" id="holeScoreMinus" aria-label="Schläge verringern">–</button><div class="stepper-val" id="holeScore">0</div><button type="button" class="stepper-btn" id="holeScorePlus" aria-label="Schläge erhöhen">+</button></div></div>
-        <div><label>Putts</label><div class="stepper"><button type="button" class="stepper-btn" id="holePuttsMinus" aria-label="Putts verringern">–</button><div class="stepper-val" id="holePutts">0</div><button type="button" class="stepper-btn" id="holePuttsPlus" aria-label="Putts erhöhen">+</button></div></div>
-      </div>
-      <div class="row">
-        <div><label>Verlorene Bälle</label><div class="stepper"><button type="button" class="stepper-btn" id="holeLostMinus" aria-label="Verlorene Bälle verringern">–</button><div class="stepper-val" id="holeLost">0</div><button type="button" class="stepper-btn" id="holeLostPlus" aria-label="Verlorene Bälle erhöhen">+</button></div></div>
-        <div><label>Sonderregel</label><button type="button" class="chip lady-toggle" id="holeLady">Lady</button></div>
-      </div>
-      <div class="holestepper">
-        <button type="button" class="navbtn holearrow" id="holePrev" aria-label="Vorheriges Loch"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <span class="holestep-label">Loch <span id="holeStepNum">1</span>/<span id="holeStepTotal">18</span></span>
-        <button type="button" class="navbtn holearrow" id="holeNext" aria-label="Nächstes Loch"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      </div>
-      <div class="navrow">
-        <button type="button" class="secondary" id="resetRound">Runde zurücksetzen</button>
-        <button type="button" class="secondary" id="openOverview">Scorecard</button>
-      </div>
-      <button type="button" class="secondary" id="undoReset" style="display:none;">Zurücksetzen rückgängig machen</button>
     </div>
     <div class="hint">Alle hinterlegten Längen sind gegen mindestens zwei unabhängige Scorecard-Quellen abgeglichen (Summen stimmen mit den offiziellen Gesamtlängen überein). Cabopino und Los Flamingos haben offiziell keinen Weiß- bzw. Blau-Abschlag; bei Los Arqueros existiert ein Blau-Abschlag, aber keine veröffentlichte Loch-für-Loch-Aufteilung dafür. Vor Ort trotzdem die ausgehändigte Karte gegenprüfen.</div>
   </div>
