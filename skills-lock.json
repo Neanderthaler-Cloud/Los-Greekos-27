@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "agent-browser": {
+      "computedHash": "a0dfac7503f69bcf529b2660fc79964064c4f179eb65695904ddc45fc0d99d20",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "agent-browser",
+      "sourceType": "node_modules",
+      "version": "0.45.1"
+    },
+    "impeccable": {
+      "commit": "a4c486206b5f17c7aab885bc314046352c62877a",
+      "computedHash": "48b10cd4340170104779e01ccabc54210976cf2366c556a0ec31e91275e3b20a",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

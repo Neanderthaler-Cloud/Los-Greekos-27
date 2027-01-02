@@ -1,2 +1,7 @@
 .worktrees/
 node_modules/
+
+# skills:start
+/.agents/skills/agent-browser
+/.claude/skills/agent-browser
+# skills:end

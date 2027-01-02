@@ -2,5 +2,9 @@
   "private": true,
   "dependencies": {
     "@vercel/blob": "^3.0.1"
+  },
+  "devDependencies": {
+    "agent-browser": "^0.45.1",
+    "skills": "^1.13.1"
   }
 }
